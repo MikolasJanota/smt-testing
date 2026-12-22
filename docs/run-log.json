@@ -1,0 +1,62 @@
+{
+  "commit": "89bfbc1bbd9af3ef8882ade53ff9fc31d6dd432d",
+  "manifest_sha256": "b94bc2ed84906cdb68f96d707dc6e484017672a678414bf91f6d09aa7d0e8aec",
+  "slurm_job": 586389,
+  "exit": 1,
+  "reason": "Observed solver differences",
+  "timeout_seconds_per_process": 10,
+  "cases": 172,
+  "results": "docs/results.csv",
+  "commands": [
+    "python3 -m unittest",
+    "sh compare.sh results",
+    "python3 run.py --blazing './check_syntax {input}' --jsonl blazing.jsonl"
+  ],
+  "versions": {
+    "cvc5": "1.3.4 f3b21c4",
+    "opensmt": "2.9.2",
+    "yices": "2.7.0",
+    "z3": "5.1.0",
+    "primo": "0.2.0 7c1040e8",
+    "blazing": "42b45c20b0045495a40b9eaf0a717e0f1c976bed",
+    "rustc": "1.98.0"
+  },
+  "counts": {
+    "cvc5": {
+      "pass": 172
+    },
+    "cvc5-strict": {
+      "pass": 172
+    },
+    "cvc5-lenient": {
+      "pass": 172
+    },
+    "opensmt": {
+      "pass": 27,
+      "error": 145
+    },
+    "yices": {
+      "pass": 137,
+      "error": 35
+    },
+    "z3": {
+      "pass": 170,
+      "no-rejection-diagnostic": 2
+    },
+    "z3-compliant": {
+      "pass": 172
+    },
+    "primo": {
+      "pass": 171,
+      "unsupported": 1
+    },
+    "blazing": {
+      "pass": 172
+    }
+  },
+  "preliminary_jobs": {
+    "586378": "CLI capability inspection",
+    "586380": "166 cases before lexical controls and location-aware diagnostics",
+    "586382": "172 cases, solver results reproduced in 586389"
+  }
+}
