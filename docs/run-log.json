@@ -1,14 +1,16 @@
 {
-  "commit": "9afbc0a74cd2a104c74848ff5b39ee817e855db5",
-  "manifest_sha256": "dae344c489a07d711821e56036a4555e7e5562ddf101ef3edcf9ad6036f0df1d",
-  "slurm_job": 586488,
+  "commit": "0a82dff9a5820251513ef366405ff9acc7ad5070",
+  "manifest_sha256": "12176ec3ee7718fe30a56413941c9282b9a5e2d7ccd38aa0a21da72479e2e082",
+  "slurm_job": 586620,
   "exit": 1,
   "reason": "Observed solver differences",
   "timeout_seconds_per_process": 10,
-  "cases": 192,
+  "cases": 311,
   "results": "docs/results.csv",
   "commands": [
-    "python3 -m unittest",
+    "src=../primo/contrib/smtlibc",
+    "cc -std=c11 -fPIC -shared \"$src/smtlib.c\" \"$src/command.c\" \"$src/typed.c\" -o libtyped.so",
+    "SMTLIBC=./libtyped.so python3 -m unittest",
     "sh compare.sh results",
     "python3 run.py --blazing './check_syntax {input}' --jsonl blazing.jsonl"
   ],
@@ -23,43 +25,54 @@
   },
   "counts": {
     "cvc5": {
-      "pass": 190,
-      "error": 2
+      "pass": 261,
+      "no-rejection-diagnostic": 46,
+      "error": 4
     },
     "cvc5-strict": {
-      "pass": 190,
-      "error": 2
+      "pass": 261,
+      "no-rejection-diagnostic": 46,
+      "error": 4
     },
     "cvc5-lenient": {
-      "pass": 190,
-      "error": 2
+      "pass": 261,
+      "no-rejection-diagnostic": 46,
+      "error": 4
     },
     "opensmt": {
-      "pass": 47,
-      "error": 145
+      "pass": 149,
+      "error": 145,
+      "no-rejection-diagnostic": 17
     },
     "yices": {
-      "pass": 155,
-      "error": 37
+      "pass": 257,
+      "error": 37,
+      "no-rejection-diagnostic": 17
     },
     "z3": {
-      "pass": 190,
-      "no-rejection-diagnostic": 2
+      "pass": 251,
+      "no-rejection-diagnostic": 57,
+      "error": 3
     },
     "z3-compliant": {
-      "pass": 192
+      "pass": 253,
+      "no-rejection-diagnostic": 55,
+      "error": 3
     },
     "primo": {
-      "pass": 191,
-      "unsupported": 1
+      "pass": 301,
+      "unsupported": 1,
+      "no-rejection-diagnostic": 9
     },
     "blazing": {
-      "pass": 192
+      "pass": 311
     }
   },
   "preliminary_jobs": {
-    "586389": "Baseline at 89bfbc1 with 172 default cases. Reused the check_syntax build.",
-    "586479": "First Unicode matrix, reproduced in 586488 after making the selection unit test independent of corpus size."
+    "586389": "Reused check_syntax build.",
+    "586488": "Prior 192-case matrix at 9afbc0a.",
+    "586612": "C build stopped on missing system headers. Subsequent jobs used the cluster header path.",
+    "586614": "Initial name matrix. Updated the syntax adapter to recognize the explicit nonstandard command rejection."
   },
   "utf8_probes": {
     "cases": 4,
@@ -97,5 +110,17 @@
       "sh compare.sh probes utf8-invalid",
       "python3 run.py --blazing './check_syntax {input}' --suite utf8-invalid --jsonl bytes.jsonl"
     ]
+  },
+  "typed_reader": {
+    "primo": "01c8d2b3fb8cef49d1031ea24d9deb47062acb08",
+    "suite": [
+      "names",
+      "names-invalid",
+      "shadowing"
+    ],
+    "logic": "QF_UF",
+    "accepted": 59,
+    "rejected": 58,
+    "passed": 117
   }
 }

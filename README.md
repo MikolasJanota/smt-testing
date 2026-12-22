@@ -1,6 +1,6 @@
 # SMT-LIB corner cases
 
-192 default cases and four optional byte sequences in standalone SMT-LIB files for testing parsers, solvers and proof
+311 default cases and four optional byte sequences in standalone SMT-LIB files for testing parsers, solvers and proof
 pipelines. Each file can be passed directly to a tool. [cases.json](cases.json)
 contains the expected responses, a short description and the SHA-256 of each
 input. The corpus works independently of Primo and the optional Python runner.
@@ -12,6 +12,9 @@ input. The corpus works independently of Primo and the optional Python runner.
 | [lexical](cases/lexical) | 6 | 0 | Paired LF and CRLF endings, plain and doubled quotes, spaces and newlines inside quoted symbols |
 | [unicode](cases/unicode) | 12 | 0 | Comments, quoted names, metadata, adjacent delimiters and distinct accent spellings |
 | [unicode-invalid](cases/unicode-invalid) | 8 | 0 | Non-ASCII bare names, keywords, numerals and separators |
+| [names](cases/names) | 59 | 0 | Quoted reserved words, aliases, case sensitivity and binding |
+| [names-invalid](cases/names-invalid) | 52 | 0 | Illegal declarations, binding sites, uses and a quoted command head |
+| [shadowing](cases/shadowing) | 6 | 2 | Attempts to shadow theory symbols in let bindings |
 | [incremental](cases/incremental) | 5 | 3 | Ordered answers across scopes and temporary assumptions |
 | [syntax](cases/syntax) | 8 | 0 | Malformed commands, bindings, delimiters and tokens |
 | [typing](cases/typing) | 4 | 4 | Scope, arity, sort mismatches and Boolean arguments in arithmetic |
@@ -52,6 +55,44 @@ runs it without a shell. Each file gets a fresh process. The default
   captured stream. Tool launch errors and input changes stop the run.
   Exit codes are 0 for all passed, 1 for a failed run and 2 for a usage or
   manifest error.
+
+## Reserved words and name resolution
+
+The target is [SMT-LIB 2.7, §§3.1 and 3.11](https://smt-lib.org/papers/smt-lib-reference-v2.7-r2026-09-09.pdf#page=24).
+The vocabulary includes all 14 general reserved words and 32 command names.
+The command grammar includes `define-funs-rec` even though the summary on
+page 104 omits it. Older language versions and solver extensions may differ.
+
+For each word, one file requires rejection of a bare declaration and a second
+declares the quoted name and asserts it with both polarities. The same pair
+covers the keyword `:named` and the numeral `17`. The unit test verifies all
+48 pairs. Further cases use `|let|` in function and binding positions,
+distinguish `Let` from `|let|`, and check that `abc` and `|abc|` refer to the
+same symbol in both directions.
+
+[Section 3.6, Remark 7](https://smt-lib.org/papers/smt-lib-reference-v2.7-r2026-09-09.pdf#page=34)
+forbids a variable from shadowing a function in the active theory signature.
+The shadowing suite tries both spellings of `and`, `or`, `true` and arithmetic
+`+`. A control allows `+` as a variable in QF_UF. A syntax-only reader should
+accept all eight shadowing inputs. A solver should diagnose them.
+
+```sh
+python3 run.py --solver 'primo --quiet {input}' --suite names --suite names-invalid --suite shadowing
+```
+
+The optional typed reader test exercises the C API used by uM directly.
+With [Primo at 01c8d2b3](https://github.com/MikolasJanota/primo/tree/01c8d2b3/contrib/smtlibc)
+checked out next to this repository, run the following from the corpus root.
+
+```sh
+src=../primo/contrib/smtlibc
+cc -std=c11 -fPIC -shared "$src/smtlib.c" "$src/command.c" "$src/typed.c" -o libtyped.so
+SMTLIBC=./libtyped.so python3 -m unittest test_names
+```
+
+The test checks acceptance and rejection for all 117 QF_UF name cases.
+The typed reader does no SAT solving. The two QF_LRA shadowing cases
+are outside this API's scope.
 
 ## Unicode and encodings
 
@@ -105,20 +146,38 @@ be new. Each configuration writes a JSONL file and differences produce a
 nonzero exit. Both cvc5 and Yices run with incremental support enabled.
 The other cvc5 options select the parsing mode.
 
-SLURM job 586488 passed 15 runner tests and produced these
+SLURM job 586620 passed 17 tests including the optional C reader test and produced these
 [per-case results](docs/results.csv). See the [run log](docs/run-log.json)
 for versions, revisions and commands.
 
-| Solver | Parser /34 | N-ary /108 | Lexical /6 | Incremental /8 | Syntax /8 | Typing /8 | Unicode /20 | Total /192 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| cvc5 1.3.4 default | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
-| cvc5 strict | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
-| cvc5 lenient | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
-| OpenSMT 2.9.2 | 0 | 0 | 4 | 7 | 8 | 8 | 20 | 47 |
-| Yices 2.7.0 | 0 | 108 | 5 | 8 | 8 | 8 | 18 | 155 |
-| Z3 5.1.0 default | 34 | 108 | 6 | 8 | 8 | 6 | 20 | 190 |
-| Z3 compliant | 34 | 108 | 6 | 8 | 8 | 8 | 20 | 192 |
-| Primo 0.2.0 (7c1040e8) | 34 | 108 | 6 | 7 | 8 | 8 | 20 | 191 |
+| Solver | Parser /34 | N-ary /108 | Lexical /6 | Incremental /8 | Syntax /8 | Typing /8 | Unicode /20 | Names /119 | Total /311 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| cvc5 1.3.4 default | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 71 | 261 |
+| cvc5 strict | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 71 | 261 |
+| cvc5 lenient | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 71 | 261 |
+| OpenSMT 2.9.2 | 0 | 0 | 4 | 7 | 8 | 8 | 20 | 102 | 149 |
+| Yices 2.7.0 | 0 | 108 | 5 | 8 | 8 | 8 | 18 | 102 | 257 |
+| Z3 5.1.0 default | 34 | 108 | 6 | 8 | 8 | 6 | 20 | 61 | 251 |
+| Z3 compliant | 34 | 108 | 6 | 8 | 8 | 8 | 20 | 61 | 253 |
+| Primo 0.2.0 (7c1040e8) | 34 | 108 | 6 | 7 | 8 | 8 | 20 | 110 | 301 |
+
+The Names column combines the three name suites. All solvers had at least
+one rejection case that exited silently. The counts below separate missing
+diagnostics from errors on valid inputs.
+
+| Tool | Valid names /59 | Syntax rejections /52 | Shadowing rejections /8 |
+| --- | ---: | ---: | ---: |
+| cvc5, all modes | 57 | 14 | 0 |
+| OpenSMT | 59 | 37 | 6 |
+| Yices | 59 | 43 | 0 |
+| Z3, both modes | 56 | 5 | 0 |
+| Primo | 59 | 51 | 0 |
+| smtlibc, QF_UF only | 59 | 52 | 6 of 6 |
+
+Primo gave no diagnostic for bare `define-const` or for the eight shadowing
+cases. cvc5 rejected `|exists|` and `|forall|` as theory symbols. Z3 reported
+errors on `|as|`, `|_|` and the function application `(|let| true)`. It also
+printed SAT after the errors. The runner treats such output as an error.
 
 The Unicode column combines the 12 positive and eight negative UTF-8 cases.
 All nine configurations rejected all eight negative inputs.
@@ -129,7 +188,7 @@ All nine configurations rejected all eight negative inputs.
   character and Yices reported a missing string terminator.
 * OpenSMT stopped at the first carriage return in all 142 parser and nary
   inputs. Those runs tell us nothing about its handling of the later terms.
-  The three additional failures were [CRLF](cases/lexical/QF_UF/crlf.smt2),
+  The three other failures outside the name suites were [CRLF](cases/lexical/QF_UF/crlf.smt2),
   [doubled quotes](cases/lexical/QF_UF/doubled-quote.smt2) and
   [check-sat-assuming](cases/incremental/QF_UF/assumption-lifetime.smt2).
   All three produced syntax errors.
@@ -140,7 +199,7 @@ All nine configurations rejected all eight negative inputs.
   `smtlib2_compliant=true` diagnosed both sort errors.
 * Primo reported `unsupported` for `check-sat-assuming`.
 
-No run returned an opposite SAT/UNSAT answer, crashed or timed out.
+No error-free run returned an opposite SAT/UNSAT answer. No tool crashed or timed out.
 In the earlier proof run (SLURM 586333, corpus revision 5420e29), Primo
 and Carcara 1.1.0 (819f309) passed the same 86 LRA parser and nary cases
 shown in the proof command above. Carcara validated 43 UNSAT proofs and
@@ -149,8 +208,8 @@ the 43 SAT runs emitted no proof.
 ## Syntax only
 
 The [blazing-smtlib example driver](https://github.com/onderjan/blazing-smtlib/blob/42b45c20b0045495a40b9eaf0a717e0f1c976bed/rust/examples/check_syntax.rs)
-passed **192/192** in job 586488. It accepted 176 syntactically valid inputs,
-including all eight typing cases. It rejected all 16 malformed
+passed **311/311** in job 586620. It accepted 243 syntactically valid inputs,
+including all typing and shadowing cases. It rejected all 68 malformed
 inputs. This test covers syntax only. It makes no solver queries.
 
 The optional driver can be built with Rust 1.98.0 in a separate checkout.
@@ -168,7 +227,7 @@ python3 run.py --blazing '../blazing-smtlib/check_syntax {input}' --jsonl syntax
 ```
 
 The adapter checks both the exit status and the driver's diagnostic.
-I/O errors and version errors cannot count as successful syntax rejections.
+A nonstandard command diagnostic counts as a rejection. I/O errors and version errors cannot count as successful syntax rejections.
 The JSONL expected values in this mode are `accept` and `reject`.
 
 ## Reuse and contribution
