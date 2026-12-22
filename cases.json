@@ -1903,5 +1903,269 @@
     ],
     "description": "An undeclared name has no sort.",
     "sha256": "1a5e29348dd8996ab5b6a2976aff69194aa89a6fdbf43734f218170eadb27522"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/bare-emoji",
+    "file": "cases/unicode-invalid/QF_UF/bare-emoji.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Unquoted four-byte character.",
+    "sha256": "8b463764c9e81e516b7ce3a8bcd945438a8dff84fb5b53154111f2eaf23c6fdb"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/bare-greek",
+    "file": "cases/unicode-invalid/QF_UF/bare-greek.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Greek letter as an unquoted name.",
+    "sha256": "13685f0d7f3ef0e438ec7afb2efe74339cf1465952f3e7c8256b5fdf1a1ffa97"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/bare-suffix",
+    "file": "cases/unicode-invalid/QF_UF/bare-suffix.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Non-ASCII letter after an ASCII prefix.",
+    "sha256": "fcdfe630b64e3ea3f4e786fed501e2b555a9aebcc130d62fe88e926731917cce"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/digits",
+    "file": "cases/unicode-invalid/QF_UF/digits.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Arabic-Indic zero in the numeral position for sort arity.",
+    "sha256": "9bfed383577d3a2df46f713e838cb874b11ed258127f0305ebbc00b607342f1c"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/em-space",
+    "file": "cases/unicode-invalid/QF_UF/em-space.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "U+2003 between a command and its argument.",
+    "sha256": "307523a9c1f47f62f12847fb06d470a8b627770d3e4da3ac636d87b7807d1bf8"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/keyword",
+    "file": "cases/unicode-invalid/QF_UF/keyword.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Keyword suffix outside the ASCII symbol alphabet.",
+    "sha256": "2ce05d473594f951bb7fa3deb5160b0041d77fbc87e3ee8892adda9334cbf3f3"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/line-separator",
+    "file": "cases/unicode-invalid/QF_UF/line-separator.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "U+2028 between a command and its argument.",
+    "sha256": "3ecfd518d44ad7d10762d3f219e293e2fd909f2dff36012a3c4456238d349d0c"
+  },
+  {
+    "id": "unicode-invalid/QF_UF/nbsp",
+    "file": "cases/unicode-invalid/QF_UF/nbsp.smt2",
+    "suite": "unicode-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "U+00A0 between a command and its argument.",
+    "sha256": "91639501ee9cfecd41faad9425fb35fa0ea7d42d09c313450f4c1e2400c21f1c"
+  },
+  {
+    "id": "unicode/QF_UF/adjacent",
+    "file": "cases/unicode/QF_UF/adjacent.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A four-byte character touches both quotes and the next command follows immediately.",
+    "sha256": "126ce2258da20a3940c427dd800ff7e578fa669a7fdaf20209b0955c6b0c93e8"
+  },
+  {
+    "id": "unicode/QF_UF/comment-chinese",
+    "file": "cases/unicode/QF_UF/comment-chinese.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A chinese comment ends at LF and the following assertion is active.",
+    "sha256": "598adfde8475bdde37490cec3473c2afda51d5643f49cbf6b4227c070c5f6069"
+  },
+  {
+    "id": "unicode/QF_UF/comment-czech",
+    "file": "cases/unicode/QF_UF/comment-czech.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A czech comment ends at LF and the following assertion is active.",
+    "sha256": "6b3eb599f7cf8989a958f220e889b2d75f4e0fda2986aeec53fbe93c089a6711"
+  },
+  {
+    "id": "unicode/QF_UF/comment-emoji",
+    "file": "cases/unicode/QF_UF/comment-emoji.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A emoji comment ends at LF and the following assertion is active.",
+    "sha256": "8c51d52663388d7db59ec7b31f0f7ab0f032348412bae708b1844e253f2d487f"
+  },
+  {
+    "id": "unicode/QF_UF/comment-greek",
+    "file": "cases/unicode/QF_UF/comment-greek.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A greek comment ends at LF and the following assertion is active.",
+    "sha256": "72deed2a042720a4f4e91b0f1785598f656f654e2a52aa597fed8b10d4681787"
+  },
+  {
+    "id": "unicode/QF_UF/comment-line-separator",
+    "file": "cases/unicode/QF_UF/comment-line-separator.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "U+2028 inside a comment does not end it.",
+    "sha256": "111ecffc438192e21a43a20bdf218f537ebe64d5c4815dc2404acf4a67c7ab20"
+  },
+  {
+    "id": "unicode/QF_UF/distinct-accents",
+    "file": "cases/unicode/QF_UF/distinct-accents.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "U+00E9 and U+0065 U+0301 denote distinct symbol spellings.",
+    "sha256": "adae61ed40a78191f3f28b9cd60a708a9efb7dcb28d2027d8d726a14a86497de"
+  },
+  {
+    "id": "unicode/QF_UF/metadata",
+    "file": "cases/unicode/QF_UF/metadata.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Raw Czech text inside a metadata string.",
+    "sha256": "336447cfc11dad0b78f764ad883f07dd35b3a4edd6665ab897ae5a5ee57d11dd"
+  },
+  {
+    "id": "unicode/QF_UF/quoted-chinese",
+    "file": "cases/unicode/QF_UF/quoted-chinese.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Repeated quoted symbol with chinese characters denotes the same Boolean.",
+    "sha256": "199e25de80fe5bc834ce0496a1dfbd452364842ae708caf4971e261da7214075"
+  },
+  {
+    "id": "unicode/QF_UF/quoted-emoji",
+    "file": "cases/unicode/QF_UF/quoted-emoji.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Repeated quoted symbol with emoji characters denotes the same Boolean.",
+    "sha256": "f85e57e345938961ad687d85393c9d33b5d67ed9b45b1ce011e43b9ec142ebc1"
+  },
+  {
+    "id": "unicode/QF_UF/quoted-greek",
+    "file": "cases/unicode/QF_UF/quoted-greek.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Repeated quoted symbol with greek characters denotes the same Boolean.",
+    "sha256": "ab008f73422897fb48523d9723e1613ce728a5d427d4d8a7fd1b629db7b59fc6"
+  },
+  {
+    "id": "unicode/QF_UF/quoted-nbsp",
+    "file": "cases/unicode/QF_UF/quoted-nbsp.smt2",
+    "suite": "unicode",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Repeated quoted symbol with nbsp characters denotes the same Boolean.",
+    "sha256": "26fe353deb77b16e9ff12d0208f957cc2f09215bc99f4a27d12e62b623cafb44"
+  },
+  {
+    "id": "utf8-invalid/QF_UF/continuation",
+    "file": "cases/utf8-invalid/QF_UF/continuation.smt2",
+    "suite": "utf8-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Strict UTF-8 probe with bytes 80 in a metadata string.",
+    "sha256": "847559394a3f85a675459a11f36db8fd649d1f941d2c59a7e851abcd0edf965a"
+  },
+  {
+    "id": "utf8-invalid/QF_UF/overlong",
+    "file": "cases/utf8-invalid/QF_UF/overlong.smt2",
+    "suite": "utf8-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Strict UTF-8 probe with bytes c0 af in a metadata string.",
+    "sha256": "4d0ed03ee2da135208c9e7e2c890f07a3e2a5cad79340f303e07d94755114466"
+  },
+  {
+    "id": "utf8-invalid/QF_UF/surrogate",
+    "file": "cases/utf8-invalid/QF_UF/surrogate.smt2",
+    "suite": "utf8-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Strict UTF-8 probe with bytes ed a0 80 in a metadata string.",
+    "sha256": "e86db1187d7bacced2e61a8fcfa8651375c9d7898540f855372c3cc5f92629b6"
+  },
+  {
+    "id": "utf8-invalid/QF_UF/truncated",
+    "file": "cases/utf8-invalid/QF_UF/truncated.smt2",
+    "suite": "utf8-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Strict UTF-8 probe with bytes e2 82 in a metadata string.",
+    "sha256": "314c965235f14f859983d62072ac3e2551c9c9db886e3f17def92cdd51595e99"
   }
 ]

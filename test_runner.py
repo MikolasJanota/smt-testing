@@ -44,6 +44,46 @@ class RunnerTests(unittest.TestCase):
         root.start()
         self.addCleanup(root.stop)
 
+    def test_encoding_selection(self):
+        probe = dict(
+            self.row,
+            id="utf8-invalid/QF_UF/overlong",
+            suite="utf8-invalid",
+            expected=["reject"],
+        )
+        for options, count in [
+            ([], 1),
+            (["--suite", "utf8-invalid"], 1),
+            (["--case", "utf8-invalid/QF_UF/overlong"], 1),
+        ]:
+            output = io.StringIO()
+            with (
+                patch.object(sys, "argv", ["run.py", "--list", *options]),
+                patch.object(run, "corpus", return_value=[self.row, probe]),
+                contextlib.redirect_stdout(output),
+            ):
+                self.assertEqual(run.main(), 0)
+            lines = output.getvalue().splitlines()
+            self.assertEqual(len(lines), count)
+            self.assertTrue(
+                all(line.startswith("utf8-invalid/") == bool(options) for line in lines)
+            )
+
+    def test_encoding_check(self):
+        path = self.root / "cases/utf8-invalid/QF_UF/example.smt2"
+        path.parent.mkdir(parents=True)
+        self.source.rename(path)
+        row = dict(
+            self.row,
+            suite="utf8-invalid",
+            file=path.relative_to(self.root).as_posix(),
+            id="utf8-invalid/QF_UF/example",
+            expected=["reject"],
+        )
+        self.manifest.write_text(json.dumps([row]))
+        with self.assertRaisesRegex(ValueError, "UTF-8 classification"):
+            run.corpus(self.root)
+
     def test_manifest(self):
         self.assertEqual(run.corpus(self.root), [self.row])
         for entries in (

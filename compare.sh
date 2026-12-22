@@ -2,6 +2,7 @@
 # Run from the repository root with all five executables on PATH.
 set -eu
 out=${1:?Usage: sh compare.sh NEW_RESULTS_DIRECTORY}
+suite=${2:-}
 mkdir -- "$out"
 python3 run.py --verify
 rc=0
@@ -10,6 +11,7 @@ compare() {
     cmd=$2
     shift 2
     printf '%s  %s\n' "$name" "$cmd"
+    if [ -n "$suite" ]; then set -- "$@" --suite "$suite"; fi
     python3 run.py --solver "$cmd {input}" --jsonl "$out/$name.jsonl" "$@" || rc=1
 }
 compare cvc5 'cvc5 --incremental'

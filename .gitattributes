@@ -1,1 +1,2 @@
 *.smt2 -text
+cases/utf8-invalid/**/*.smt2 -diff

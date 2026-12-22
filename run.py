@@ -14,7 +14,9 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SUITES = ("parser", "nary", "lexical", "incremental", "syntax", "typing")
+SINGLE = ("parser", "nary", "lexical", "unicode")
+SYNTAX_ERRORS = ("syntax", "unicode-invalid", "utf8-invalid")
+SUITES = (*SINGLE, "incremental", *SYNTAX_ERRORS, "typing")
 LOGICS = ("QF_UF", "QF_LRA")
 DIAGNOSTIC = re.compile(
     r"(?im)^\s*(?:\(error\b|(?:at line [0-9]+:[ \t]*)?(?:parse|syntax|type) error\b)"
@@ -54,7 +56,15 @@ def corpus(root):
         if digest(path) != row["sha256"]:
             raise ValueError(f"input hash mismatch: {path}")
         want = row["expected"]
-        if suite in ("syntax", "typing"):
+        if suite in ("unicode", "unicode-invalid", "utf8-invalid"):
+            try:
+                path.read_bytes().decode("utf-8")
+                valid_utf8 = True
+            except UnicodeDecodeError:
+                valid_utf8 = False
+            if valid_utf8 == (suite == "utf8-invalid"):
+                raise ValueError(f"wrong UTF-8 classification: {path}")
+        if suite in SYNTAX_ERRORS or suite == "typing":
             ok = want == ["reject"]
         else:
             ok = (
@@ -145,7 +155,7 @@ def run_case(row, args):
     path = ROOT / row["file"]
     result = {"id": row["id"], "sha256": row["sha256"], "expected": row["expected"]}
     if args.blazing:
-        result["expected"] = ["reject" if row["suite"] == "syntax" else "accept"]
+        result["expected"] = ["reject" if row["suite"] in SYNTAX_ERRORS else "accept"]
     with tempfile.TemporaryDirectory(prefix="smt-case-") as tmp:
         proof = Path(tmp) / "proof.alethe"
         stage = "parser" if args.blazing else "solver"
@@ -222,7 +232,12 @@ def main():
         help="ignore standalone success acknowledgments",
     )
     cli.add_argument("--logic", choices=LOGICS)
-    cli.add_argument("--suite", action="append", choices=SUITES)
+    cli.add_argument(
+        "--suite",
+        action="append",
+        choices=SUITES,
+        help="repeatable, utf8-invalid is opt-in",
+    )
     cli.add_argument("--case", help="exact case id")
     cli.add_argument("--timeout", type=float, default=10, help="seconds per process")
     cli.add_argument("--jsonl", type=Path, help="create a fresh result file")
@@ -234,7 +249,8 @@ def main():
     rows = [
         r
         for r in rows
-        if (not a.suite or r["suite"] in a.suite)
+        if (r["suite"] != "utf8-invalid" or a.case or a.suite)
+        and (not a.suite or r["suite"] in a.suite)
         and (not a.logic or r["logic"] == a.logic)
         and (a.case is None or a.case == r["id"])
     ]
@@ -261,9 +277,9 @@ def main():
             s in " ".join(a.checker) for s in ("{proof}", "{input}")
         ) or "{proof}" not in " ".join(a.solver):
             cli.error("solver and checker must each include {proof} and {input}")
-        if any(r["suite"] not in ("parser", "nary", "lexical") for r in rows):
+        if any(r["suite"] not in SINGLE for r in rows):
             cli.error(
-                "proof checking requires single-query cases (--suite parser --suite nary --suite lexical)"
+                "proof checking requires single-query cases (--suite parser --suite nary --suite lexical --suite unicode)"
             )
     elif "{proof}" in tool:
         cli.error("use --checker with {proof}")
