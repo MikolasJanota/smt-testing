@@ -14,9 +14,11 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SUITES = ("parser", "nary", "incremental", "syntax", "typing")
+SUITES = ("parser", "nary", "lexical", "incremental", "syntax", "typing")
 LOGICS = ("QF_UF", "QF_LRA")
-DIAGNOSTIC = re.compile(r"(?im)^\s*(?:\(error\b|(?:parse|syntax|type) error\b)")
+DIAGNOSTIC = re.compile(
+    r"(?im)^\s*(?:\(error\b|(?:at line [0-9]+:[ \t]*)?(?:parse|syntax|type) error\b)"
+)
 ERROR = re.compile(r"(?im)^\s*error\b")
 
 
@@ -123,19 +125,41 @@ def verdict(expected, code, out, err, allow_success=False):
     return "pass" if lines == expected else "wrong-output"
 
 
+def blazing_verdict(expected, code, out, err):
+    # check_syntax returns Err(u32) on failure. Rust prints the number on
+    # stderr and uses exit 1 for every Err, including I/O and version errors.
+    if code < 0 or code >= 128 or "panicked at" in err:
+        return "crash"
+    if code == 0 and not out and err.strip() == "Successfully read SMT-LIB file":
+        return "pass" if expected == ["accept"] else "unexpected-accept"
+    if (
+        code == 1
+        and not out
+        and err.startswith(("Error lexing file:", "Error parsing file:"))
+    ):
+        return "pass" if expected == ["reject"] else "unexpected-reject"
+    return "driver-error"
+
+
 def run_case(row, args):
     path = ROOT / row["file"]
     result = {"id": row["id"], "sha256": row["sha256"], "expected": row["expected"]}
+    if args.blazing:
+        result["expected"] = ["reject" if row["suite"] == "syntax" else "accept"]
     with tempfile.TemporaryDirectory(prefix="smt-case-") as tmp:
         proof = Path(tmp) / "proof.alethe"
-        stage = "solver"
+        stage = "parser" if args.blazing else "solver"
         try:
-            code, out, err = invoke(command(args.solver, path, proof), args.timeout)
+            code, out, err = invoke(
+                command(args.blazing or args.solver, path, proof), args.timeout
+            )
             result.update(
                 exit=code,
                 stdout=out[:1024],
                 stderr=err[:1024],
-                status=verdict(row["expected"], code, out, err, args.allow_success),
+                status=blazing_verdict(result["expected"], code, out, err)
+                if args.blazing
+                else verdict(row["expected"], code, out, err, args.allow_success),
             )
             if digest(path) != row["sha256"]:
                 result["status"] = "input-changed"
@@ -184,6 +208,11 @@ def main():
     action.add_argument(
         "--solver", type=shlex.split, help="command with {input}, optionally {proof}"
     )
+    action.add_argument(
+        "--blazing",
+        type=shlex.split,
+        help="blazing-smtlib check_syntax command with {input}",
+    )
     cli.add_argument(
         "--checker", type=shlex.split, help="proof checker with {proof} and {input}"
     )
@@ -211,8 +240,10 @@ def main():
     ]
     if not rows:
         cli.error("selection matches no cases")
-    if not a.solver and (a.checker is not None or a.jsonl):
-        cli.error("--checker and --jsonl require --solver")
+    if not a.solver and (a.checker is not None or a.allow_success):
+        cli.error("--checker and --allow-success require --solver")
+    if a.jsonl and not (a.solver or a.blazing):
+        cli.error("--jsonl requires --solver or --blazing")
     if a.list:
         for row in rows:
             print(row["id"], *row["expected"])
@@ -222,18 +253,19 @@ def main():
         return 0
     if not math.isfinite(a.timeout) or a.timeout <= 0:
         cli.error("timeout must be positive and finite")
-    if not a.solver or "{input}" not in " ".join(a.solver):
-        cli.error("solver command must include {input}")
+    tool = " ".join(a.solver or a.blazing or [])
+    if "{input}" not in tool:
+        cli.error("tool command must include {input}")
     if a.checker is not None:
         if not all(
             s in " ".join(a.checker) for s in ("{proof}", "{input}")
         ) or "{proof}" not in " ".join(a.solver):
             cli.error("solver and checker must each include {proof} and {input}")
-        if any(r["suite"] not in ("parser", "nary") for r in rows):
+        if any(r["suite"] not in ("parser", "nary", "lexical") for r in rows):
             cli.error(
-                "proof checking requires single-query cases (--suite parser --suite nary)"
+                "proof checking requires single-query cases (--suite parser --suite nary --suite lexical)"
             )
-    elif "{proof}" in " ".join(a.solver):
+    elif "{proof}" in tool:
         cli.error("use --checker with {proof}")
     try:
         log = a.jsonl.open("x", encoding="utf-8") if a.jsonl else None
@@ -252,6 +284,7 @@ def main():
                 if result["status"] in (
                     "input-changed",
                     "solver-io-error",
+                    "parser-io-error",
                     "checker-io-error",
                 ):
                     break

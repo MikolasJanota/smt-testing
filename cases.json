@@ -101,6 +101,72 @@
     "sha256": "afe6c15baa745ddadcc0b041e89cb41f5957695f88bfd5978e66668eec34cbd7"
   },
   {
+    "id": "lexical/QF_UF/crlf",
+    "file": "cases/lexical/QF_UF/crlf.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "CRLF after each command, with no metadata.",
+    "sha256": "e2af1f295286c42f35966473b76654d4948cbbce55349b3ca4cbe73582b1e547"
+  },
+  {
+    "id": "lexical/QF_UF/doubled-quote",
+    "file": "cases/lexical/QF_UF/doubled-quote.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Two adjacent quotes inside a metadata string encode one quote.",
+    "sha256": "54abedc318cc3d8fe9df6503e8b0e010d57d9c766329a8cf66c5bd3331f4c994"
+  },
+  {
+    "id": "lexical/QF_UF/lf",
+    "file": "cases/lexical/QF_UF/lf.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "LF control for the same three commands with CRLF.",
+    "sha256": "f53546af81920cdde638b98b69df7c8f1a7a65a034e018a0a1ab84a8d0a0b7a3"
+  },
+  {
+    "id": "lexical/QF_UF/multiline-symbol",
+    "file": "cases/lexical/QF_UF/multiline-symbol.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A newline inside a quoted metadata symbol.",
+    "sha256": "e25779b4b682add6e876d753a95c35fc6e662d72868b581158cc37375a76832b"
+  },
+  {
+    "id": "lexical/QF_UF/plain-string",
+    "file": "cases/lexical/QF_UF/plain-string.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Plain string control for the doubled quote.",
+    "sha256": "efdfa7b90ed0ce9ce6550f5cf6098589dcb1ec9a2ab4340c56db4a0723e4e1a1"
+  },
+  {
+    "id": "lexical/QF_UF/quoted-symbol",
+    "file": "cases/lexical/QF_UF/quoted-symbol.smt2",
+    "suite": "lexical",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A space inside a quoted metadata symbol.",
+    "sha256": "13219be0a44adf1916680da725ee5e7765318d4292a1b4655f341277cad8644c"
+  },
+  {
     "id": "nary/QF_LRA/bool-and-3-sat",
     "file": "cases/nary/QF_LRA/bool-and-3-sat.smt2",
     "suite": "nary",

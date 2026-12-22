@@ -34,6 +34,7 @@ class RunnerTests(unittest.TestCase):
         self.manifest = self.root / "cases.json"
         self.manifest.write_text(json.dumps([self.row]))
         self.args = argparse.Namespace(
+            blazing=None,
             allow_success=False,
             solver=["s", "{input}", "{proof}"],
             checker=["c", "{proof}", "{input}"],
@@ -78,6 +79,22 @@ class RunnerTests(unittest.TestCase):
         ]:
             with self.subTest(out=out, err=err):
                 self.assertEqual(run.verdict(["reject"], code, out, err), want)
+
+    def test_located_diagnostic(self):
+        message = "At line 2: syntax error, unexpected TK_SYM"
+        self.assertEqual(run.verdict(["reject"], 0, message, ""), "pass")
+        self.assertEqual(run.verdict(["sat"], 0, "sat", message), "error")
+
+    def test_blazing(self):
+        for expected, code, err, status in [
+            ("accept", 0, "Successfully read SMT-LIB file", "pass"),
+            ("reject", 0, "Successfully read SMT-LIB file", "unexpected-accept"),
+            ("reject", 1, "Error parsing file: expected term", "pass"),
+            ("accept", 1, "Error lexing file: bad token", "unexpected-reject"),
+            ("reject", 1, "Error reading file: unavailable", "driver-error"),
+            ("reject", 101, "thread panicked at line 10", "crash"),
+        ]:
+            self.assertEqual(run.blazing_verdict([expected], code, "", err), status)
 
     def test_order(self):
         for out, want in [
