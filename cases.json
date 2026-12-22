@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "incremental/QF_LRA/chain-rollback",
+    "file": "cases/incremental/QF_LRA/chain-rollback.smt2",
+    "suite": "incremental",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat",
+      "unsat",
+      "sat"
+    ],
+    "description": "A comparison chain constrains two scoped queries.",
+    "sha256": "684bd882424bf5d74a97f9cbf918c19cfd693d672a184589ac8e516a90168933"
+  },
+  {
+    "id": "incremental/QF_LRA/rational-alias",
+    "file": "cases/incremental/QF_LRA/rational-alias.smt2",
+    "suite": "incremental",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat",
+      "unsat",
+      "sat"
+    ],
+    "description": "Decimal and fractional syntax denote the same number.",
+    "sha256": "f2f8edd8e36c3a90f332ec5d81bc26b134f10973b228132405a779c3a51a667f"
+  },
+  {
+    "id": "incremental/QF_LRA/strict-bound",
+    "file": "cases/incremental/QF_LRA/strict-bound.smt2",
+    "suite": "incremental",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat",
+      "sat"
+    ],
+    "description": "Remove a strict bound before testing the endpoint.",
+    "sha256": "2d1c2fb6c10895b833718bc10c230fc9b760f97dc5b4f471bbe43e99add73ff6"
+  },
+  {
+    "id": "incremental/QF_UF/assumption-lifetime",
+    "file": "cases/incremental/QF_UF/assumption-lifetime.smt2",
+    "suite": "incremental",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat",
+      "sat",
+      "sat"
+    ],
+    "description": "Assumptions apply to one query only.",
+    "sha256": "ad229d4a2bd19ca7b6f94c531dc4a2c38d0fc1e1a25a2b5752356fbad6ffdd37"
+  },
+  {
+    "id": "incremental/QF_UF/congruence-rollback",
+    "file": "cases/incremental/QF_UF/congruence-rollback.smt2",
+    "suite": "incremental",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat",
+      "sat"
+    ],
+    "description": "An equality forces congruence only inside its frame.",
+    "sha256": "a491096f88327b984801b0201ee03ef0b79b2def6c46b4e0cf8d5d7c1c8ecd3e"
+  },
+  {
+    "id": "incremental/QF_UF/local-name",
+    "file": "cases/incremental/QF_UF/local-name.smt2",
+    "suite": "incremental",
+    "logic": "QF_UF",
+    "expected": [
+      "sat",
+      "sat"
+    ],
+    "description": "A local declaration expires before redeclaration.",
+    "sha256": "97251b8d4f80d82fa5e412a4b3616c2d5c54bed45507b8699288ece737bc0ab1"
+  },
+  {
+    "id": "incremental/QF_UF/nested-scopes",
+    "file": "cases/incremental/QF_UF/nested-scopes.smt2",
+    "suite": "incremental",
+    "logic": "QF_UF",
+    "expected": [
+      "sat",
+      "unsat",
+      "unsat",
+      "sat"
+    ],
+    "description": "Popping two frames removes their contradiction.",
+    "sha256": "da380ccc25e698435bcef52380a70ee854a28dec77f4e64593f093a21dce05ad"
+  },
+  {
+    "id": "incremental/QF_UF/quoted-delimiter",
+    "file": "cases/incremental/QF_UF/quoted-delimiter.smt2",
+    "suite": "incremental",
+    "logic": "QF_UF",
+    "expected": [
+      "sat",
+      "sat"
+    ],
+    "description": "Count actual queries across a quoted delimiter and a comment.",
+    "sha256": "afe6c15baa745ddadcc0b041e89cb41f5957695f88bfd5978e66668eec34cbd7"
+  },
+  {
+    "id": "nary/QF_LRA/bool-and-3-sat",
+    "file": "cases/nary/QF_LRA/bool-and-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "b0635aa419c9d1f89d45e46b912f02249d0397ed9ae49ba09ece11cc258e1d2d"
+  },
+  {
+    "id": "nary/QF_LRA/bool-and-3-unsat",
+    "file": "cases/nary/QF_LRA/bool-and-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "aec6af8c5f6c65f6dc861d5c8cda7c2dc0b5989ea11714eb1fe0608f4476e2e4"
+  },
+  {
+    "id": "nary/QF_LRA/bool-and-4-sat",
+    "file": "cases/nary/QF_LRA/bool-and-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "f514430988a9abdb15010a0a85c24a567e92ae5ce658feba404275843048bab8"
+  },
+  {
+    "id": "nary/QF_LRA/bool-and-4-unsat",
+    "file": "cases/nary/QF_LRA/bool-and-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "1e2d023eaa5efc4021da7ce3d2b075d7f7ea50968778bebc4ae829017fa2718e"
+  },
+  {
+    "id": "nary/QF_LRA/bool-distinct-3-sat",
+    "file": "cases/nary/QF_LRA/bool-distinct-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "79a1d32a67ed6ddcf255bdafefac4519641d6b0742821e6a75123238176bd532"
+  },
+  {
+    "id": "nary/QF_LRA/bool-distinct-3-unsat",
+    "file": "cases/nary/QF_LRA/bool-distinct-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "c101febf7182563fc9f400aa786389b03abab80acb956f1cc3e50b5dca56a243"
+  },
+  {
+    "id": "nary/QF_LRA/bool-distinct-4-sat",
+    "file": "cases/nary/QF_LRA/bool-distinct-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "74da12473f9cc6b4b6f6fabba713e912899ff63b984eb0801c7573b22c03f28c"
+  },
+  {
+    "id": "nary/QF_LRA/bool-distinct-4-unsat",
+    "file": "cases/nary/QF_LRA/bool-distinct-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "11895500908eb35b7fadbdb54e83dfdf591c3dd1ab651577bf083120e4ca91c1"
+  },
+  {
+    "id": "nary/QF_LRA/bool-equal-3-sat",
+    "file": "cases/nary/QF_LRA/bool-equal-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "a96e3f3b22587c197866100595ac1a2852cf11c9f671de47a34ba1da976dfe91"
+  },
+  {
+    "id": "nary/QF_LRA/bool-equal-3-unsat",
+    "file": "cases/nary/QF_LRA/bool-equal-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "af890ca0bcecf2e05c9790b2b52bf34dbf4d341cc99448441ac46a5eb10d048b"
+  },
+  {
+    "id": "nary/QF_LRA/bool-equal-4-sat",
+    "file": "cases/nary/QF_LRA/bool-equal-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "fdf7c1d09c6c5d500307ef5c0dddce01740117a2f863b5002754bc3f4fa1dc56"
+  },
+  {
+    "id": "nary/QF_LRA/bool-equal-4-unsat",
+    "file": "cases/nary/QF_LRA/bool-equal-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "88305f2fb3d12b058fec3757e07e0b5958e250e15c362dde3ce5c48590493a83"
+  },
+  {
+    "id": "nary/QF_LRA/bool-or-3-sat",
+    "file": "cases/nary/QF_LRA/bool-or-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "f5a66a734c07ea06d64d65bb2a40ee2a3ae4a4d2df9941351f6b5cc5ae0c076e"
+  },
+  {
+    "id": "nary/QF_LRA/bool-or-3-unsat",
+    "file": "cases/nary/QF_LRA/bool-or-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "e9c1ce6f3c6c257aad44846168da98f559ba51769bc7e054811a3147ea9e94c8"
+  },
+  {
+    "id": "nary/QF_LRA/bool-or-4-sat",
+    "file": "cases/nary/QF_LRA/bool-or-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "a8162634fa9d6a93a31cb006fa64ce47fc8983940e029ab8a678f2325b8ccfc1"
+  },
+  {
+    "id": "nary/QF_LRA/bool-or-4-unsat",
+    "file": "cases/nary/QF_LRA/bool-or-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "20e35f5283deee6d5be53a6a324ebdeced2ceba2622e1790937662262802930e"
+  },
+  {
+    "id": "nary/QF_LRA/bool-xor-3-sat",
+    "file": "cases/nary/QF_LRA/bool-xor-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "24cfef9d2798da297577a117a048e410173008fdfd51e200889c84f6a0a92d65"
+  },
+  {
+    "id": "nary/QF_LRA/bool-xor-3-unsat",
+    "file": "cases/nary/QF_LRA/bool-xor-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "db84c92c872402dffcd589f73c3b3e84f4677ca0b98d70426fc32a65f3e2fb61"
+  },
+  {
+    "id": "nary/QF_LRA/bool-xor-4-sat",
+    "file": "cases/nary/QF_LRA/bool-xor-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "5a9ee15ef7f96ff6d3da56e9d1d59319b0f40d848bfc9606d4dcf51649135dec"
+  },
+  {
+    "id": "nary/QF_LRA/bool-xor-4-unsat",
+    "file": "cases/nary/QF_LRA/bool-xor-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "2e89b4887a639150927b267a721d2bfdc0acab24c33da7fd50f57e510a007a88"
+  },
+  {
+    "id": "nary/QF_LRA/distinct-3-sat",
+    "file": "cases/nary/QF_LRA/distinct-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "a0f00b3a46ec2e1ec17083b764166c9c7eeb8cfc58f0475205fdfe2100d7fa22"
+  },
+  {
+    "id": "nary/QF_LRA/distinct-3-unsat",
+    "file": "cases/nary/QF_LRA/distinct-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "0e7f12320cd66ba7e4ecf26a00a12aa494a4fed56f80765f9f1ca724298fa158"
+  },
+  {
+    "id": "nary/QF_LRA/distinct-4-sat",
+    "file": "cases/nary/QF_LRA/distinct-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "8be8f941ec7b3286c1571895d07e18825e1f51265d21cca471d836121fd59d7d"
+  },
+  {
+    "id": "nary/QF_LRA/distinct-4-unsat",
+    "file": "cases/nary/QF_LRA/distinct-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "0686353c0c7a981bbc9e8f039dfb5c52f6cfcbeb3cf8cfb8d52fc1893e36f7c6"
+  },
+  {
+    "id": "nary/QF_LRA/divide-3-sat",
+    "file": "cases/nary/QF_LRA/divide-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with / over exact reals.",
+    "sha256": "5aa384ec5807035d58ab0f375eaeeaefe6e9cde44b461d384712ae4a7e5a7852"
+  },
+  {
+    "id": "nary/QF_LRA/divide-3-unsat",
+    "file": "cases/nary/QF_LRA/divide-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with / over exact reals.",
+    "sha256": "b5acae66f58ee47548a775c0e22b6e4d404f54cc2b4358d89eae6a9c1ec4c458"
+  },
+  {
+    "id": "nary/QF_LRA/divide-4-sat",
+    "file": "cases/nary/QF_LRA/divide-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with / over exact reals.",
+    "sha256": "f7405c5114b296be196f56807ebe8ba302849b38b257e28dbb564ee0a72dd64e"
+  },
+  {
+    "id": "nary/QF_LRA/divide-4-unsat",
+    "file": "cases/nary/QF_LRA/divide-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with / over exact reals.",
+    "sha256": "0ff416ddeb3e38a13619922084b9bc1b4b310b8b8f6aa327017149e47692bb00"
+  },
+  {
+    "id": "nary/QF_LRA/equal-3-sat",
+    "file": "cases/nary/QF_LRA/equal-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "8f2ef1fb6ec8e728a9d8b9cfc9d215f56afac2d720a9194488c0e22648ddfcad"
+  },
+  {
+    "id": "nary/QF_LRA/equal-3-unsat",
+    "file": "cases/nary/QF_LRA/equal-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "dcedf3558fb493b120c292b19d128c5005bb77ccc00bab466ceb6730d3f3d2a8"
+  },
+  {
+    "id": "nary/QF_LRA/equal-4-sat",
+    "file": "cases/nary/QF_LRA/equal-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "fc09d5980dd28d113309bbea92fd7a2f29197247785152108d0a664ab02e5955"
+  },
+  {
+    "id": "nary/QF_LRA/equal-4-unsat",
+    "file": "cases/nary/QF_LRA/equal-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "7575982cc39a387d4f739e7b6e764d7bc00dfa0c12f8a047600a9266d2103028"
+  },
+  {
+    "id": "nary/QF_LRA/ge-3-sat",
+    "file": "cases/nary/QF_LRA/ge-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "e6659c469c62abd8503572b7ecd047655681615a19514754f08666165f8f6322"
+  },
+  {
+    "id": "nary/QF_LRA/ge-3-unsat",
+    "file": "cases/nary/QF_LRA/ge-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "e8be39498a08d494fbb9b54de2f273c12602e950c2f3fb25ce0a027956abf66a"
+  },
+  {
+    "id": "nary/QF_LRA/ge-4-sat",
+    "file": "cases/nary/QF_LRA/ge-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "aaf3e82d0c3bcf1a7028a54396aea50dc8588e2055442e5b11f8aed1d3c2caa1"
+  },
+  {
+    "id": "nary/QF_LRA/ge-4-unsat",
+    "file": "cases/nary/QF_LRA/ge-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "4e8b981613aa43485079f1893ce7ffa2e38073cb9e393ad4b0240defe6e56eb7"
+  },
+  {
+    "id": "nary/QF_LRA/gt-3-sat",
+    "file": "cases/nary/QF_LRA/gt-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "3da7008f2ef5b6ebc77c94f8ddc2dd4733edfceb376367e79004f02ed4c666f5"
+  },
+  {
+    "id": "nary/QF_LRA/gt-3-unsat",
+    "file": "cases/nary/QF_LRA/gt-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "2645aed43f052f1a078f6c38513638d61c29192fb503c85cdf12f3a9d76cd24d"
+  },
+  {
+    "id": "nary/QF_LRA/gt-4-sat",
+    "file": "cases/nary/QF_LRA/gt-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "54303d1011398cbc5e78db9875ceca186701048a1e10cff11aaf915985049af7"
+  },
+  {
+    "id": "nary/QF_LRA/gt-4-unsat",
+    "file": "cases/nary/QF_LRA/gt-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "423792b6a215d38699dc4022331e9adf3b117745c298e37fcb6c0a4146c8b47a"
+  },
+  {
+    "id": "nary/QF_LRA/implies-3-sat",
+    "file": "cases/nary/QF_LRA/implies-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "a25cbb676fda12ae642e68d3f275d564465719315e7973c085f2e54613a0ecea"
+  },
+  {
+    "id": "nary/QF_LRA/implies-3-unsat",
+    "file": "cases/nary/QF_LRA/implies-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "504cceaaf7b54a4fef1d7d46d061a0990d4331ff6c3bcb5877735d7dd399b8ef"
+  },
+  {
+    "id": "nary/QF_LRA/implies-4-sat",
+    "file": "cases/nary/QF_LRA/implies-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "fcdd4ec033504c7dfec4363ca8730e995803aee5b2ea73cada7b67460ceb61a4"
+  },
+  {
+    "id": "nary/QF_LRA/implies-4-unsat",
+    "file": "cases/nary/QF_LRA/implies-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "b8e295a64b06ca6fc667f2c3ee63ce547dcfbdd2e4bf823ebcdb833afc58e936"
+  },
+  {
+    "id": "nary/QF_LRA/le-3-sat",
+    "file": "cases/nary/QF_LRA/le-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "474e2190ead2a143b16be94fe8c718c450061afbc3e065a85d3eb872344e752b"
+  },
+  {
+    "id": "nary/QF_LRA/le-3-unsat",
+    "file": "cases/nary/QF_LRA/le-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "681b736381e0811e94d703b1e097b1bcdeee0ca861eaf3a38d75d0417425dc37"
+  },
+  {
+    "id": "nary/QF_LRA/le-4-sat",
+    "file": "cases/nary/QF_LRA/le-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "eaf2f198f45b82516e623d9777b3d0cf296a99a132265c6ef03ef7266ad8238e"
+  },
+  {
+    "id": "nary/QF_LRA/le-4-unsat",
+    "file": "cases/nary/QF_LRA/le-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "c759b0980c9bbc6993f02445505103113c00ff0a42c683a0f570481e92eb8a69"
+  },
+  {
+    "id": "nary/QF_LRA/lt-3-sat",
+    "file": "cases/nary/QF_LRA/lt-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "c92692f1811aaccf84b90e9830a5495e96ea5024501525891c7b959f3c032d50"
+  },
+  {
+    "id": "nary/QF_LRA/lt-3-unsat",
+    "file": "cases/nary/QF_LRA/lt-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "f74093220690d9155e6fc9bc8aa388289a65ab6e0712d4a717a0d3f6a6b46fc3"
+  },
+  {
+    "id": "nary/QF_LRA/lt-4-sat",
+    "file": "cases/nary/QF_LRA/lt-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "d27b6e6a09b44d8fa39da437953d741933b84c0fff3e8e5ad490e2def8d3ec42"
+  },
+  {
+    "id": "nary/QF_LRA/lt-4-unsat",
+    "file": "cases/nary/QF_LRA/lt-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first adjacent comparison holds and the second fails.",
+    "sha256": "3ae6b3a067b95f946eb7f87471871d6ae0c093eb7585ef2494d535be92df0086"
+  },
+  {
+    "id": "nary/QF_LRA/minus-3-sat",
+    "file": "cases/nary/QF_LRA/minus-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with - over exact reals.",
+    "sha256": "df5025051e9521ea85714e18a4a16947547945bd983e84088b297d60e6567658"
+  },
+  {
+    "id": "nary/QF_LRA/minus-3-unsat",
+    "file": "cases/nary/QF_LRA/minus-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with - over exact reals.",
+    "sha256": "5edde4729f5050ab0920a391f813256c65634fd93362d75125bb82a0652b52f2"
+  },
+  {
+    "id": "nary/QF_LRA/minus-4-sat",
+    "file": "cases/nary/QF_LRA/minus-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with - over exact reals.",
+    "sha256": "8b33433a75edc734c28f41103437ffae8059cac81faaff2cc3ea6a009b78f0fd"
+  },
+  {
+    "id": "nary/QF_LRA/minus-4-unsat",
+    "file": "cases/nary/QF_LRA/minus-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with - over exact reals.",
+    "sha256": "4a7c462c4d9c6793e49b83af5513033325af1557a77504592c0fb610e3d69fd8"
+  },
+  {
+    "id": "nary/QF_LRA/nested-3-sat",
+    "file": "cases/nary/QF_LRA/nested-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "b11b38496b9a6ada9cebd66bea16ac073b4952edba25173dd715f03d3c912bf7"
+  },
+  {
+    "id": "nary/QF_LRA/nested-3-unsat",
+    "file": "cases/nary/QF_LRA/nested-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "b343a9931254f3009db8f20be9184f073960f1801dbaaeec7dbedc96c8905e3c"
+  },
+  {
+    "id": "nary/QF_LRA/nested-4-sat",
+    "file": "cases/nary/QF_LRA/nested-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "c47152279de4c12313d7632f6eb9273ee76ed982e6309ecbc6e7f10694c71bc0"
+  },
+  {
+    "id": "nary/QF_LRA/nested-4-unsat",
+    "file": "cases/nary/QF_LRA/nested-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "eb000830aac76b88999afe0e1e19fafdff9bb96706e2231edb9a084ba5dcab52"
+  },
+  {
+    "id": "nary/QF_LRA/plus-3-sat",
+    "file": "cases/nary/QF_LRA/plus-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with + over exact reals.",
+    "sha256": "43c18a97c43130b8c7c88afce619f7ee9499711493e6f54baa08a904373ceb46"
+  },
+  {
+    "id": "nary/QF_LRA/plus-3-unsat",
+    "file": "cases/nary/QF_LRA/plus-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with + over exact reals.",
+    "sha256": "b279618e0d58a923c832f88ccf029531b40c89326a0fed85ab360f6ecee7367e"
+  },
+  {
+    "id": "nary/QF_LRA/plus-4-sat",
+    "file": "cases/nary/QF_LRA/plus-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with + over exact reals.",
+    "sha256": "941c114274b28bf8f6b2b5e444536389c1994fb7c87e966c9e1a45511b48ea63"
+  },
+  {
+    "id": "nary/QF_LRA/plus-4-unsat",
+    "file": "cases/nary/QF_LRA/plus-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with + over exact reals.",
+    "sha256": "fa25b207e1a11dcdaec35d58415f6063ec05575ecc694ba04ba53855ab57b29d"
+  },
+  {
+    "id": "nary/QF_LRA/times-3-sat",
+    "file": "cases/nary/QF_LRA/times-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with * over exact reals.",
+    "sha256": "83aa29b35418d0881d956d4063d5cf5d83b690d0d7dbb1fecb7314818a784110"
+  },
+  {
+    "id": "nary/QF_LRA/times-3-unsat",
+    "file": "cases/nary/QF_LRA/times-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with * over exact reals.",
+    "sha256": "3ef146e0e9c9dfe67f9ed4a18538269d13ea961ba5d321cfaad138b1abcd769c"
+  },
+  {
+    "id": "nary/QF_LRA/times-4-sat",
+    "file": "cases/nary/QF_LRA/times-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "Evaluate a left fold with * over exact reals.",
+    "sha256": "d6996b3f7f68ecd1869766df7c7648838dd0978109bc003c02ed68bc18a9662c"
+  },
+  {
+    "id": "nary/QF_LRA/times-4-unsat",
+    "file": "cases/nary/QF_LRA/times-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Evaluate a left fold with * over exact reals.",
+    "sha256": "880cccc0ed7c10957916a0e31546d01380a26a58f58ba1a7d9ebb3f60910ac47"
+  },
+  {
+    "id": "nary/QF_UF/bool-and-3-sat",
+    "file": "cases/nary/QF_UF/bool-and-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "5159988fd40605fa5c28b24f769c47f1ec3b218d6f3a1efd2485ddceb977f3f4"
+  },
+  {
+    "id": "nary/QF_UF/bool-and-3-unsat",
+    "file": "cases/nary/QF_UF/bool-and-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "9ca09b928d186679f1fd5cda4f057573b58e0b92133ca581702d38c3df489259"
+  },
+  {
+    "id": "nary/QF_UF/bool-and-4-sat",
+    "file": "cases/nary/QF_UF/bool-and-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "4153adece181b3da3e4cdd7a3cfda7895b94fe2cbc5c2f2aa03d6799589485f4"
+  },
+  {
+    "id": "nary/QF_UF/bool-and-4-unsat",
+    "file": "cases/nary/QF_UF/bool-and-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later conjunct is false.",
+    "sha256": "67438658f736f9c962aba2163d2e0b3519d7cf4f17cb0ecc5b514f1267e5629b"
+  },
+  {
+    "id": "nary/QF_UF/bool-distinct-3-sat",
+    "file": "cases/nary/QF_UF/bool-distinct-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "fa741420c777334d123760302e5cf9a72ff65197189e0367db9bfb2f11d0c922"
+  },
+  {
+    "id": "nary/QF_UF/bool-distinct-3-unsat",
+    "file": "cases/nary/QF_UF/bool-distinct-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "c63feef325634abacd4c2f6ab8857fc299d8f021b919ae25eb5c67625f91c4f6"
+  },
+  {
+    "id": "nary/QF_UF/bool-distinct-4-sat",
+    "file": "cases/nary/QF_UF/bool-distinct-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "4868a48e064fc0c2d78fb620ce74025e9d180f8861dc1dec152375c6aef03b90"
+  },
+  {
+    "id": "nary/QF_UF/bool-distinct-4-unsat",
+    "file": "cases/nary/QF_UF/bool-distinct-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Three or more Booleans cannot be pairwise distinct.",
+    "sha256": "665ed0a2908896e3437d4af0e131e7aefdc505cbd23b317df45a30b539be911c"
+  },
+  {
+    "id": "nary/QF_UF/bool-equal-3-sat",
+    "file": "cases/nary/QF_UF/bool-equal-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "593e5ac2f77f71c5c329e8f46710734b86c0fb389b9c5f1f396f2457b50a9cfa"
+  },
+  {
+    "id": "nary/QF_UF/bool-equal-3-unsat",
+    "file": "cases/nary/QF_UF/bool-equal-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "00d201bc0be68d9c86941d12426dd55e7bab418830c56290a85f4682147dd23d"
+  },
+  {
+    "id": "nary/QF_UF/bool-equal-4-sat",
+    "file": "cases/nary/QF_UF/bool-equal-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "0187da87e49b9b08828bcf5851eca965ed6a702519eb753c72987f880cad8156"
+  },
+  {
+    "id": "nary/QF_UF/bool-equal-4-unsat",
+    "file": "cases/nary/QF_UF/bool-equal-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first two Booleans agree and the third differs.",
+    "sha256": "59f60cb94de6206278413b1f88ef9d3b349085b3302b3bc4a3ad8728f0ee811f"
+  },
+  {
+    "id": "nary/QF_UF/bool-or-3-sat",
+    "file": "cases/nary/QF_UF/bool-or-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "d977c420f3fac5fce1c00fd833cf829a53ca821002bf1c63e8ec8562916c78e0"
+  },
+  {
+    "id": "nary/QF_UF/bool-or-3-unsat",
+    "file": "cases/nary/QF_UF/bool-or-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "8799945c4dd0b4c4c13d8e628e3233ff0a53b68007d213b8bce91cda66d5aa8a"
+  },
+  {
+    "id": "nary/QF_UF/bool-or-4-sat",
+    "file": "cases/nary/QF_UF/bool-or-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "5910e2b007dd84c993c6fdca7a699b13288db3869d710ec1f73688ad399f32b5"
+  },
+  {
+    "id": "nary/QF_UF/bool-or-4-unsat",
+    "file": "cases/nary/QF_UF/bool-or-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A later disjunct is true.",
+    "sha256": "d3761f8c9b74e4334a5da06662c139b961c5ded575638af2cd1d69fe5a0b9157"
+  },
+  {
+    "id": "nary/QF_UF/bool-xor-3-sat",
+    "file": "cases/nary/QF_UF/bool-xor-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "8adb499a160644f349c0279880f379a13a76e07e468c8dee356f71ce345b643a"
+  },
+  {
+    "id": "nary/QF_UF/bool-xor-3-unsat",
+    "file": "cases/nary/QF_UF/bool-xor-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "f9adbe3b9309e98188ff583d9eca3ee14d662942b42ad0ff9e83709e871e9205"
+  },
+  {
+    "id": "nary/QF_UF/bool-xor-4-sat",
+    "file": "cases/nary/QF_UF/bool-xor-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "8013acd6f5df17dc93b46bdd924ff738d41c9957fbe2e88fe417b31dbddb342a"
+  },
+  {
+    "id": "nary/QF_UF/bool-xor-4-unsat",
+    "file": "cases/nary/QF_UF/bool-xor-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Parity changes when the fourth argument is included.",
+    "sha256": "f96546cfd037a087b87118b0151e67967dff4da5142b0d253615cac890e70e3d"
+  },
+  {
+    "id": "nary/QF_UF/choice-3-sat",
+    "file": "cases/nary/QF_UF/choice-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A failed distinct test selects the second branch under a function.",
+    "sha256": "c0079901dfb9136456658fcd478408dba743b61b0a21433b34c7160c60022c87"
+  },
+  {
+    "id": "nary/QF_UF/choice-3-unsat",
+    "file": "cases/nary/QF_UF/choice-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A failed distinct test selects the second branch under a function.",
+    "sha256": "f7bfb653bbea67c8461d8e7f38f7c040ebb4354adcac8fea7a1aa6cdbcbc43b2"
+  },
+  {
+    "id": "nary/QF_UF/choice-4-sat",
+    "file": "cases/nary/QF_UF/choice-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A failed distinct test selects the second branch under a function.",
+    "sha256": "275d18777ecd06f00ba2d05adc80932f13924df86d420229fa2ac7c2c9a016c0"
+  },
+  {
+    "id": "nary/QF_UF/choice-4-unsat",
+    "file": "cases/nary/QF_UF/choice-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A failed distinct test selects the second branch under a function.",
+    "sha256": "2cc8396169fc8d236783737f81ef84bb1f6343997eba020e9164dd05a291718e"
+  },
+  {
+    "id": "nary/QF_UF/distinct-3-sat",
+    "file": "cases/nary/QF_UF/distinct-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "cddc670165771a323c645f9235d4988f21cd67fb467ea64715381daf93263afc"
+  },
+  {
+    "id": "nary/QF_UF/distinct-3-unsat",
+    "file": "cases/nary/QF_UF/distinct-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "25d03e471b25ff3f29fd2621a08dfd0f47de77b0201aa6cc447158b33bea6a0e"
+  },
+  {
+    "id": "nary/QF_UF/distinct-4-sat",
+    "file": "cases/nary/QF_UF/distinct-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "20ec110143b74cf1f4b71e495a32e8ff640f0616d4efdcdff531b1c2018d05ef"
+  },
+  {
+    "id": "nary/QF_UF/distinct-4-unsat",
+    "file": "cases/nary/QF_UF/distinct-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The first and third operands coincide.",
+    "sha256": "515a3988d1423ad759cf9239b3500e5cb37ba2cf37cff2de64452fb925f6572d"
+  },
+  {
+    "id": "nary/QF_UF/equal-3-sat",
+    "file": "cases/nary/QF_UF/equal-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "ab68dfc29136db22dbb361dd5e74af8de37d32999a2a6945497f6dfbda702c58"
+  },
+  {
+    "id": "nary/QF_UF/equal-3-unsat",
+    "file": "cases/nary/QF_UF/equal-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "2bd4f36baa6aa8ff6120b63d4df95155a08d469b73f8798702435e44847c0422"
+  },
+  {
+    "id": "nary/QF_UF/equal-4-sat",
+    "file": "cases/nary/QF_UF/equal-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "cdc6b6d14875c690d6a48562f66cb651cf25f1d8470aadff79341422836aa14e"
+  },
+  {
+    "id": "nary/QF_UF/equal-4-unsat",
+    "file": "cases/nary/QF_UF/equal-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Equality fails on the second adjacent pair.",
+    "sha256": "693f726b053675b16c1d23a1011b7d446f457fb8fe6d212a5782dd531a8c9f87"
+  },
+  {
+    "id": "nary/QF_UF/implies-3-sat",
+    "file": "cases/nary/QF_UF/implies-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "4842a9710d10f66e9d26ca81fc852b635c838d41753982eaa670b5399c7f62a8"
+  },
+  {
+    "id": "nary/QF_UF/implies-3-unsat",
+    "file": "cases/nary/QF_UF/implies-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "d5e668388528f8b93606e90f29de2653256229f826c4ba3d535fa48d9a5efbf3"
+  },
+  {
+    "id": "nary/QF_UF/implies-4-sat",
+    "file": "cases/nary/QF_UF/implies-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "d273cad2ca93f5135d29e94ad6744df5111bd2d49eb3e202fbe10fc3fc41aa2e"
+  },
+  {
+    "id": "nary/QF_UF/implies-4-unsat",
+    "file": "cases/nary/QF_UF/implies-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Right association makes a false antecedent decisive.",
+    "sha256": "07ef06000b69810a6fa7d954a91f82716171d11820bf579b9e6647e1dbb53cbf"
+  },
+  {
+    "id": "nary/QF_UF/nested-3-sat",
+    "file": "cases/nary/QF_UF/nested-3-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "91d946d190e361f125b8480a7bf73d776b82c02c6da3b771bee6d7d2eeb9e51d"
+  },
+  {
+    "id": "nary/QF_UF/nested-3-unsat",
+    "file": "cases/nary/QF_UF/nested-3-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "5d76e468d9d06fffbb5163275a336a140343119b77383997d764659f9f45c10a"
+  },
+  {
+    "id": "nary/QF_UF/nested-4-sat",
+    "file": "cases/nary/QF_UF/nested-4-sat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "eeb60009ab4f4a7d52ff2b9aed7c88bcb0dda9039fb1ed2c66164212b378381a"
+  },
+  {
+    "id": "nary/QF_UF/nested-4-unsat",
+    "file": "cases/nary/QF_UF/nested-4-unsat.smt2",
+    "suite": "nary",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A let-bound disequality fails under implication.",
+    "sha256": "d4b6479034e8d629a356f6179e3359c9c9f6e044e27ab64e0e01203af50b5638"
+  },
+  {
+    "id": "parser/QF_LRA/comment-sat",
+    "file": "cases/parser/QF_LRA/comment-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A CRLF comment contains a closing parenthesis and a command.",
+    "sha256": "abd1e8025ba36f5c028b397aeb3b26f3684acb6292ccbb8c48539ded00a51be8"
+  },
+  {
+    "id": "parser/QF_LRA/comment-unsat",
+    "file": "cases/parser/QF_LRA/comment-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A CRLF comment contains a closing parenthesis and a command.",
+    "sha256": "5cd1203d8baad660b6832925a2b8850992822c174917bad316c05d61d1df7a0a"
+  },
+  {
+    "id": "parser/QF_LRA/decimal-sat",
+    "file": "cases/parser/QF_LRA/decimal-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The same rational occurs in an equality and a comparison chain.",
+    "sha256": "06b1de1c6c8704ac12b1c0ebf344bfd9fd4822ea624d01bdd8aaff3f63ea4785"
+  },
+  {
+    "id": "parser/QF_LRA/decimal-unsat",
+    "file": "cases/parser/QF_LRA/decimal-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The same rational occurs in an equality and a comparison chain.",
+    "sha256": "ca3d03e46b313442368bfaf816c8fed9391d6ec060d43ea12c371d8eede4b69c"
+  },
+  {
+    "id": "parser/QF_LRA/macro-sat",
+    "file": "cases/parser/QF_LRA/macro-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A zero-argument definition refers to a quoted alias.",
+    "sha256": "3156fa28ad36f91d34297d34a0cbdb8933cb172f3cf01cd095e9b9ad6682c303"
+  },
+  {
+    "id": "parser/QF_LRA/macro-unsat",
+    "file": "cases/parser/QF_LRA/macro-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A zero-argument definition refers to a quoted alias.",
+    "sha256": "423b524f51730c9971c2b485cb9aed87735a05876f1b1e6f82c333c3baa16f3a"
+  },
+  {
+    "id": "parser/QF_LRA/numeric-name-sat",
+    "file": "cases/parser/QF_LRA/numeric-name-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The symbol |17| is distinct from the numeral 17.",
+    "sha256": "62bf54e90ed540062569e393667020bc770274dff5516e6eeb04b8bed3c9e11b"
+  },
+  {
+    "id": "parser/QF_LRA/numeric-name-unsat",
+    "file": "cases/parser/QF_LRA/numeric-name-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The symbol |17| is distinct from the numeral 17.",
+    "sha256": "9372f4cfc2fc5005a6b3dffacec7d5603ee0efefe1b3e35ab4eec7a8c072493f"
+  },
+  {
+    "id": "parser/QF_LRA/parallel-sat",
+    "file": "cases/parser/QF_LRA/parallel-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "The second binding reads the outer value of p.",
+    "sha256": "f98f276ff74997631c6d7dc3f6d4dd3fb9092932321111df8fc40f554c7aaa17"
+  },
+  {
+    "id": "parser/QF_LRA/parallel-unsat",
+    "file": "cases/parser/QF_LRA/parallel-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The second binding reads the outer value of p.",
+    "sha256": "3d50b2ef6c3dfce99f00e33a8aec41af8c11d25fecb56f1675bee420fd9e4f58"
+  },
+  {
+    "id": "parser/QF_LRA/quoted-close-sat",
+    "file": "cases/parser/QF_LRA/quoted-close-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A right parenthesis occurs inside a quoted name.",
+    "sha256": "b709acb2d17dde5d53d8a3f5b5f57ebc521f277efd14fba80ff3e4c8e7d48976"
+  },
+  {
+    "id": "parser/QF_LRA/quoted-close-unsat",
+    "file": "cases/parser/QF_LRA/quoted-close-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A right parenthesis occurs inside a quoted name.",
+    "sha256": "c790080061fe9bdd49bed7269f6cea2c431a88b781d298a69ba874565c0f1e7e"
+  },
+  {
+    "id": "parser/QF_LRA/quoted-head-sat",
+    "file": "cases/parser/QF_LRA/quoted-head-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A reserved word names a Boolean constant when quoted.",
+    "sha256": "8accb986b3ab42830c6f4a78cae7933907a84350c7c875d15e43ccd07ba82343"
+  },
+  {
+    "id": "parser/QF_LRA/quoted-head-unsat",
+    "file": "cases/parser/QF_LRA/quoted-head-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A reserved word names a Boolean constant when quoted.",
+    "sha256": "8b4e2a9d6e4b3d8ed495eacf66f32b642379d7fa57a5449cb266e3e0152d3fda"
+  },
+  {
+    "id": "parser/QF_LRA/shadow-bare-sat",
+    "file": "cases/parser/QF_LRA/shadow-bare-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A bare binding shadows a quoted declaration.",
+    "sha256": "6cf7efcc049490735e84dd8041751eff2ca8d1ac0ade2474858dddcf18006573"
+  },
+  {
+    "id": "parser/QF_LRA/shadow-bare-unsat",
+    "file": "cases/parser/QF_LRA/shadow-bare-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A bare binding shadows a quoted declaration.",
+    "sha256": "100c1e5bce16e96d25240be8e9bad5c9591b218633c37ea9a42ba226ca4c74b9"
+  },
+  {
+    "id": "parser/QF_LRA/shadow-quoted-sat",
+    "file": "cases/parser/QF_LRA/shadow-quoted-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "sat"
+    ],
+    "description": "A quoted binding shadows an unquoted declaration.",
+    "sha256": "ade428b5108d9c3353eb2f478a22969ccd03bab445f947eb92f6720178e69453"
+  },
+  {
+    "id": "parser/QF_LRA/shadow-quoted-unsat",
+    "file": "cases/parser/QF_LRA/shadow-quoted-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_LRA",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A quoted binding shadows an unquoted declaration.",
+    "sha256": "bf10277d7660c19304a815246f2331867b4dc1cdaa694f46bb28b9acff7b2bfb"
+  },
+  {
+    "id": "parser/QF_UF/comment-sat",
+    "file": "cases/parser/QF_UF/comment-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A CRLF comment contains a closing parenthesis and a command.",
+    "sha256": "350bf696dfa5130f05f5b435f617b0c1ea8843e632bfbc1d3672871ebd47a07e"
+  },
+  {
+    "id": "parser/QF_UF/comment-unsat",
+    "file": "cases/parser/QF_UF/comment-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A CRLF comment contains a closing parenthesis and a command.",
+    "sha256": "73d3517d872c22a98299cb1a22dd6eda9dca316e68b5db378d8c41c8dcd57bfb"
+  },
+  {
+    "id": "parser/QF_UF/macro-sat",
+    "file": "cases/parser/QF_UF/macro-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A zero-argument definition refers to a quoted alias.",
+    "sha256": "b83df6082cb068c167ed46362233227b24b4d3ac51a74c875f1fff5385a59e8b"
+  },
+  {
+    "id": "parser/QF_UF/macro-unsat",
+    "file": "cases/parser/QF_UF/macro-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A zero-argument definition refers to a quoted alias.",
+    "sha256": "b696cc2a5eb8cacbf387729f0fae754ce327ea0ee4ecc72672e25c58deeb5b75"
+  },
+  {
+    "id": "parser/QF_UF/parallel-sat",
+    "file": "cases/parser/QF_UF/parallel-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The second binding reads the outer value of p.",
+    "sha256": "5a91d3188f0d227debcc612cb270b76908b7de20cc0214d4cc409e60143568cc"
+  },
+  {
+    "id": "parser/QF_UF/parallel-unsat",
+    "file": "cases/parser/QF_UF/parallel-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "The second binding reads the outer value of p.",
+    "sha256": "ae73eaf6be2766a84efe8435436a9190a820a14230c6d231f363aaf6d28179cd"
+  },
+  {
+    "id": "parser/QF_UF/quoted-close-sat",
+    "file": "cases/parser/QF_UF/quoted-close-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A right parenthesis occurs inside a quoted name.",
+    "sha256": "a19ccb98d03174f22d18cdfd57e41197be8bbc885fdff3b3373f42c545e0b782"
+  },
+  {
+    "id": "parser/QF_UF/quoted-close-unsat",
+    "file": "cases/parser/QF_UF/quoted-close-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A right parenthesis occurs inside a quoted name.",
+    "sha256": "750b5281cf4f5144acee6cec2832a84f4a923048f06f192122b531e40011fa1e"
+  },
+  {
+    "id": "parser/QF_UF/quoted-head-sat",
+    "file": "cases/parser/QF_UF/quoted-head-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A reserved word names a Boolean constant when quoted.",
+    "sha256": "98d927e8e59d806de6fc7510f368322d8247a8f0c5cdb2d5839138780ec6a0be"
+  },
+  {
+    "id": "parser/QF_UF/quoted-head-unsat",
+    "file": "cases/parser/QF_UF/quoted-head-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A reserved word names a Boolean constant when quoted.",
+    "sha256": "968bcae2d54cddb724167d44d5515dc93f4a7ff629944672e3d5507d73b60bfb"
+  },
+  {
+    "id": "parser/QF_UF/quoted-object-sat",
+    "file": "cases/parser/QF_UF/quoted-object-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A quoted object is bound to a local name.",
+    "sha256": "7bccc18024a48f8b758f180422ccfbf41dc87ae8d070189510953e9f686978b6"
+  },
+  {
+    "id": "parser/QF_UF/quoted-object-unsat",
+    "file": "cases/parser/QF_UF/quoted-object-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A quoted object is bound to a local name.",
+    "sha256": "c261d034ac4047419a33f6c8729afd0d9a0e9b8af9676adb4d4aaf7cc7055f86"
+  },
+  {
+    "id": "parser/QF_UF/shadow-bare-sat",
+    "file": "cases/parser/QF_UF/shadow-bare-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A bare binding shadows a quoted declaration.",
+    "sha256": "bce8b4fb067b5c217fcced3bce76b8f7a6e421e68b81c37300f20c054e0f8e6d"
+  },
+  {
+    "id": "parser/QF_UF/shadow-bare-unsat",
+    "file": "cases/parser/QF_UF/shadow-bare-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A bare binding shadows a quoted declaration.",
+    "sha256": "f01d64205d8727bfcdf5d6d74f0b3621673572bee21a6101e690db494feb3a6a"
+  },
+  {
+    "id": "parser/QF_UF/shadow-quoted-sat",
+    "file": "cases/parser/QF_UF/shadow-quoted-sat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A quoted binding shadows an unquoted declaration.",
+    "sha256": "f5f395d5317cb23b327d8a5cf8fd10527ecd300ccb3e224b4806ea1df34468c0"
+  },
+  {
+    "id": "parser/QF_UF/shadow-quoted-unsat",
+    "file": "cases/parser/QF_UF/shadow-quoted-unsat.smt2",
+    "suite": "parser",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "A quoted binding shadows an unquoted declaration.",
+    "sha256": "3733ac451e248377de6a9216db24ac4fc00031fe2478742d1dc1659c6cdd7ef1"
+  },
+  {
+    "id": "syntax/QF_UF/bad-parameter",
+    "file": "cases/syntax/QF_UF/bad-parameter.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A formal parameter must be a pair.",
+    "sha256": "6618f2186752310198394f0564d4705f3068447861a5a01966b9eda92b34fb2c"
+  },
+  {
+    "id": "syntax/QF_UF/binding-shape",
+    "file": "cases/syntax/QF_UF/binding-shape.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binding needs a value.",
+    "sha256": "8778a2f28dcdf6077750a11f44ad7983d3381aac75160d1635a434c82c261679"
+  },
+  {
+    "id": "syntax/QF_UF/empty-assert",
+    "file": "cases/syntax/QF_UF/empty-assert.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "An assertion requires a term.",
+    "sha256": "df92a19a386339c312329cf2b2c6ff4e05542582e1ec02e16e960ed3c7a52845"
+  },
+  {
+    "id": "syntax/QF_UF/extra-close",
+    "file": "cases/syntax/QF_UF/extra-close.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Unmatched closing parenthesis.",
+    "sha256": "5ce30687b2a383fc298dba6041d8a4e323be2fae44d7dc166bd1ab095e3c0857"
+  },
+  {
+    "id": "syntax/QF_UF/missing-body",
+    "file": "cases/syntax/QF_UF/missing-body.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A definition needs a body.",
+    "sha256": "9b0f69cc4c1fa5cc7b218483342a7976fdcdc87a89c0d0a3a13e0600335f1836"
+  },
+  {
+    "id": "syntax/QF_UF/unclosed-assert",
+    "file": "cases/syntax/QF_UF/unclosed-assert.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Missing closing parenthesis.",
+    "sha256": "483eb2066bad69df23cbf937430c218bff732be2afcc99149a7575dfb4127257"
+  },
+  {
+    "id": "syntax/QF_UF/unclosed-quote",
+    "file": "cases/syntax/QF_UF/unclosed-quote.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Unterminated quoted identifier.",
+    "sha256": "5157c08c7d2cbb22b698df220daa62bacc48211b004d68f0dcf4bf41df340efc"
+  },
+  {
+    "id": "syntax/QF_UF/unclosed-string",
+    "file": "cases/syntax/QF_UF/unclosed-string.smt2",
+    "suite": "syntax",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Unterminated string literal.",
+    "sha256": "4bd7ab63296c95150382aa43904732c8da8a5a79b60bface2befa6bf873f574e"
+  },
+  {
+    "id": "typing/QF_LRA/boolean-addend",
+    "file": "cases/typing/QF_LRA/boolean-addend.smt2",
+    "suite": "typing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "A Boolean cannot be added to a number.",
+    "sha256": "7dac1be649fca02b5877de67ab8e2637a649a2e3899e19d6ce66ec177464150e"
+  },
+  {
+    "id": "typing/QF_LRA/branch-sort",
+    "file": "cases/typing/QF_LRA/branch-sort.smt2",
+    "suite": "typing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "The branches must agree in sort.",
+    "sha256": "c9c63965bc7f710a974423d7e4ba4066c85f91bb2e116bcfdb2ffdf8bb3a63f9"
+  },
+  {
+    "id": "typing/QF_LRA/real-assertion",
+    "file": "cases/typing/QF_LRA/real-assertion.smt2",
+    "suite": "typing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "An assertion must have sort Bool.",
+    "sha256": "24c3ebce4a555d4162771ef9298ef255841cc4252accac60c5069aa13efbe176"
+  },
+  {
+    "id": "typing/QF_LRA/real-guard",
+    "file": "cases/typing/QF_LRA/real-guard.smt2",
+    "suite": "typing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "A conditional guard must have sort Bool.",
+    "sha256": "499e28aa11a44c499571d7e81cbe4f4a16b54827353bd6fe281c9dbcfa95bcf0"
+  },
+  {
+    "id": "typing/QF_UF/function-arity",
+    "file": "cases/typing/QF_UF/function-arity.smt2",
+    "suite": "typing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A unary function cannot take two arguments.",
+    "sha256": "dfe3fbb3b1edcbcd36d26d45c12fa2ad510ed48922ccd956f508596c3783d4bf"
+  },
+  {
+    "id": "typing/QF_UF/let-sibling",
+    "file": "cases/typing/QF_UF/let-sibling.smt2",
+    "suite": "typing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Sibling bindings are simultaneous.",
+    "sha256": "24c70c212cde74ad2dcec83720bf841eb7bbf14c429afeecc27d45a3499051a5"
+  },
+  {
+    "id": "typing/QF_UF/sort-mismatch",
+    "file": "cases/typing/QF_UF/sort-mismatch.smt2",
+    "suite": "typing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "Equality requires compatible sorts.",
+    "sha256": "69962bf1ee866bce100021c40a8d4ff8fb098f9a09c010a5077b0cf34d5b4c63"
+  },
+  {
+    "id": "typing/QF_UF/undeclared",
+    "file": "cases/typing/QF_UF/undeclared.smt2",
+    "suite": "typing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "An undeclared name has no sort.",
+    "sha256": "1a5e29348dd8996ab5b6a2976aff69194aa89a6fdbf43734f218170eadb27522"
+  }
+]
