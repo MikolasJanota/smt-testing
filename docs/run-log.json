@@ -1,11 +1,11 @@
 {
-  "commit": "89bfbc1bbd9af3ef8882ade53ff9fc31d6dd432d",
-  "manifest_sha256": "b94bc2ed84906cdb68f96d707dc6e484017672a678414bf91f6d09aa7d0e8aec",
-  "slurm_job": 586389,
+  "commit": "9afbc0a74cd2a104c74848ff5b39ee817e855db5",
+  "manifest_sha256": "dae344c489a07d711821e56036a4555e7e5562ddf101ef3edcf9ad6036f0df1d",
+  "slurm_job": 586488,
   "exit": 1,
   "reason": "Observed solver differences",
   "timeout_seconds_per_process": 10,
-  "cases": 172,
+  "cases": 192,
   "results": "docs/results.csv",
   "commands": [
     "python3 -m unittest",
@@ -23,40 +23,79 @@
   },
   "counts": {
     "cvc5": {
-      "pass": 172
+      "pass": 190,
+      "error": 2
     },
     "cvc5-strict": {
-      "pass": 172
+      "pass": 190,
+      "error": 2
     },
     "cvc5-lenient": {
-      "pass": 172
+      "pass": 190,
+      "error": 2
     },
     "opensmt": {
-      "pass": 27,
+      "pass": 47,
       "error": 145
     },
     "yices": {
-      "pass": 137,
-      "error": 35
+      "pass": 155,
+      "error": 37
     },
     "z3": {
-      "pass": 170,
+      "pass": 190,
       "no-rejection-diagnostic": 2
     },
     "z3-compliant": {
-      "pass": 172
+      "pass": 192
     },
     "primo": {
-      "pass": 171,
+      "pass": 191,
       "unsupported": 1
     },
     "blazing": {
-      "pass": 172
+      "pass": 192
     }
   },
   "preliminary_jobs": {
-    "586378": "CLI capability inspection",
-    "586380": "166 cases before lexical controls and location-aware diagnostics",
-    "586382": "172 cases, solver results reproduced in 586389"
+    "586389": "Baseline at 89bfbc1 with 172 default cases. Reused the check_syntax build.",
+    "586479": "First Unicode matrix, reproduced in 586488 after making the selection unit test independent of corpus size."
+  },
+  "utf8_probes": {
+    "cases": 4,
+    "results": "docs/utf8-probes.csv",
+    "counts": {
+      "cvc5": {
+        "pass": 4
+      },
+      "cvc5-strict": {
+        "pass": 4
+      },
+      "cvc5-lenient": {
+        "pass": 4
+      },
+      "opensmt": {
+        "no-rejection-diagnostic": 4
+      },
+      "yices": {
+        "pass": 4
+      },
+      "z3": {
+        "no-rejection-diagnostic": 4
+      },
+      "z3-compliant": {
+        "no-rejection-diagnostic": 4
+      },
+      "primo": {
+        "no-rejection-diagnostic": 4
+      },
+      "blazing": {
+        "unexpected-accept": 4
+      }
+    },
+    "commands": [
+      "sh compare.sh probes utf8-invalid",
+      "python3 run.py --blazing './check_syntax {input}' --suite utf8-invalid --jsonl bytes.jsonl"
+    ]
   }
 }

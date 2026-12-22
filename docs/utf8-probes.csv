@@ -1,0 +1,5 @@
+id,cvc5,cvc5-strict,cvc5-lenient,opensmt,yices,z3,z3-compliant,primo,blazing
+utf8-invalid/QF_UF/continuation,pass,pass,pass,no-rejection-diagnostic,pass,no-rejection-diagnostic,no-rejection-diagnostic,no-rejection-diagnostic,unexpected-accept
+utf8-invalid/QF_UF/overlong,pass,pass,pass,no-rejection-diagnostic,pass,no-rejection-diagnostic,no-rejection-diagnostic,no-rejection-diagnostic,unexpected-accept
+utf8-invalid/QF_UF/surrogate,pass,pass,pass,no-rejection-diagnostic,pass,no-rejection-diagnostic,no-rejection-diagnostic,no-rejection-diagnostic,unexpected-accept
+utf8-invalid/QF_UF/truncated,pass,pass,pass,no-rejection-diagnostic,pass,no-rejection-diagnostic,no-rejection-diagnostic,no-rejection-diagnostic,unexpected-accept

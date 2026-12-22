@@ -1,6 +1,6 @@
 # SMT-LIB corner cases
 
-172 small, standalone SMT-LIB inputs for testing parsers, solvers and proof
+192 default cases and four optional byte sequences in standalone SMT-LIB files for testing parsers, solvers and proof
 pipelines. Each file can be passed directly to a tool. [cases.json](cases.json)
 contains the expected responses, a short description and the SHA-256 of each
 input. The corpus works independently of Primo and the optional Python runner.
@@ -10,12 +10,14 @@ input. The corpus works independently of Primo and the optional Python runner.
 | [parser](cases/parser) | 16 | 18 | Quoted symbols, comments, shadowing, simultaneous let bindings, definitions and decimals |
 | [nary](cases/nary) | 40 | 68 | Three and four arguments, including implication, xor, equality, distinct, chained comparisons, subtraction and division |
 | [lexical](cases/lexical) | 6 | 0 | Paired LF and CRLF endings, plain and doubled quotes, spaces and newlines inside quoted symbols |
+| [unicode](cases/unicode) | 12 | 0 | Comments, quoted names, metadata, adjacent delimiters and distinct accent spellings |
+| [unicode-invalid](cases/unicode-invalid) | 8 | 0 | Non-ASCII bare names, keywords, numerals and separators |
 | [incremental](cases/incremental) | 5 | 3 | Ordered answers across scopes and temporary assumptions |
 | [syntax](cases/syntax) | 8 | 0 | Malformed commands, bindings, delimiters and tokens |
 | [typing](cases/typing) | 4 | 4 | Scope, arity, sort mismatches and Boolean arguments in arithmetic |
 
 The first two suites contain 71 SAT and 71 UNSAT cases. The six lexical controls are SAT. The incremental
-suite has several queries per file. The last two suites deliberately omit
+suite has several queries per file. Rejection cases deliberately omit
 `check-sat`. They require a diagnostic for an invalid command.
 
 ## Run
@@ -51,6 +53,35 @@ runs it without a shell. Each file gets a fresh process. The default
   Exit codes are 0 for all passed, 1 for a failed run and 2 for a usage or
   manifest error.
 
+## Unicode and encodings
+
+[SMT-LIB 2.7 §3.1](https://smt-lib.org/papers/smt-lib-reference-v2.7-r2026-09-09.pdf#page=22)
+allows Unicode in comments, quoted symbols and string literals.
+Bare names and keywords use an ASCII alphabet. Only space, tab, LF and CR
+separate tokens as whitespace. A comment ends on LF or CR, even when it
+contains U+2028. Both Unicode suites use valid UTF-8. The metadata examples
+use `set-info` in QF_UF and exercise the generic lexer. The
+[Unicode Strings theory](https://smt-lib.org/theories-UnicodeStrings.shtml)
+has separate rules for string constants.
+
+```sh
+python3 run.py --suite unicode --suite unicode-invalid --solver 'cvc5 --incremental --strict-parsing {input}'
+sh compare.sh probes utf8-invalid
+```
+
+The optional [utf8-invalid](cases/utf8-invalid) suite contains a stray
+continuation byte, an overlong encoding, a surrogate encoding and an
+incomplete sequence in metadata. The runner verifies the encoding of all
+three suites. Only explicit suite or case selection runs these four probes.
+Their rejection expectation assumes a strict UTF-8 input policy. The
+standard permits other encodings, so [probe results](docs/utf8-probes.csv)
+are separate from the default totals.
+
+cvc5 and Yices diagnosed all four probes, but gave the same diagnostics for
+valid non-ASCII metadata. These observations cannot establish UTF-8 validation.
+Primo, OpenSMT and both Z3 modes gave no rejection diagnostic. The blazing
+driver reported success on all four.
+
 ## Check Alethe proofs
 
 ```sh
@@ -74,21 +105,28 @@ be new. Each configuration writes a JSONL file and differences produce a
 nonzero exit. Both cvc5 and Yices run with incremental support enabled.
 The other cvc5 options select the parsing mode.
 
-SLURM job 586389 passed 13 runner tests and produced these
+SLURM job 586488 passed 15 runner tests and produced these
 [per-case results](docs/results.csv). See the [run log](docs/run-log.json)
 for versions, revisions and commands.
 
-| Solver | Parser /34 | N-ary /108 | Lexical /6 | Incremental /8 | Syntax /8 | Typing /8 | Total /172 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| cvc5 1.3.4 default | 34 | 108 | 6 | 8 | 8 | 8 | 172 |
-| cvc5 strict | 34 | 108 | 6 | 8 | 8 | 8 | 172 |
-| cvc5 lenient | 34 | 108 | 6 | 8 | 8 | 8 | 172 |
-| OpenSMT 2.9.2 | 0 | 0 | 4 | 7 | 8 | 8 | 27 |
-| Yices 2.7.0 | 0 | 108 | 5 | 8 | 8 | 8 | 137 |
-| Z3 5.1.0 default | 34 | 108 | 6 | 8 | 8 | 6 | 170 |
-| Z3 compliant | 34 | 108 | 6 | 8 | 8 | 8 | 172 |
-| Primo 0.2.0 (7c1040e8) | 34 | 108 | 6 | 7 | 8 | 8 | 171 |
+| Solver | Parser /34 | N-ary /108 | Lexical /6 | Incremental /8 | Syntax /8 | Typing /8 | Unicode /20 | Total /192 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| cvc5 1.3.4 default | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
+| cvc5 strict | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
+| cvc5 lenient | 34 | 108 | 6 | 8 | 8 | 8 | 18 | 190 |
+| OpenSMT 2.9.2 | 0 | 0 | 4 | 7 | 8 | 8 | 20 | 47 |
+| Yices 2.7.0 | 0 | 108 | 5 | 8 | 8 | 8 | 18 | 155 |
+| Z3 5.1.0 default | 34 | 108 | 6 | 8 | 8 | 6 | 20 | 190 |
+| Z3 compliant | 34 | 108 | 6 | 8 | 8 | 8 | 20 | 192 |
+| Primo 0.2.0 (7c1040e8) | 34 | 108 | 6 | 7 | 8 | 8 | 20 | 191 |
 
+The Unicode column combines the 12 positive and eight negative UTF-8 cases.
+All nine configurations rejected all eight negative inputs.
+
+* cvc5 in all three modes and Yices rejected both valid metadata strings
+  ([Czech text](cases/unicode/QF_UF/metadata.smt2) and
+  [emoji](cases/unicode/QF_UF/adjacent.smt2)). cvc5 reported a non-printable
+  character and Yices reported a missing string terminator.
 * OpenSMT stopped at the first carriage return in all 142 parser and nary
   inputs. Those runs tell us nothing about its handling of the later terms.
   The three additional failures were [CRLF](cases/lexical/QF_UF/crlf.smt2),
@@ -111,9 +149,9 @@ the 43 SAT runs emitted no proof.
 ## Syntax only
 
 The [blazing-smtlib example driver](https://github.com/onderjan/blazing-smtlib/blob/42b45c20b0045495a40b9eaf0a717e0f1c976bed/rust/examples/check_syntax.rs)
-passed **172/172** in job 586389. It accepted 164 syntactically valid inputs,
-including all eight typing cases. It detected six grammar errors and two
-lexical errors. This test covers syntax only. It makes no solver queries.
+passed **192/192** in job 586488. It accepted 176 syntactically valid inputs,
+including all eight typing cases. It rejected all 16 malformed
+inputs. This test covers syntax only. It makes no solver queries.
 
 The optional driver can be built with Rust 1.98.0 in a separate checkout.
 The commands below use the unmodified library and example directly.
@@ -138,7 +176,7 @@ The JSONL expected values in this mode are `accept` and `reject`.
 The parser and nary files were exported from
 [Primo's qualification cases](https://github.com/MikolasJanota/primo/blob/01c8d2b3fb8cef49d1031ea24d9deb47062acb08/scripts/qualification/source_prefix/check_nary.py).
 All 142 hashes match the archived inputs recorded in Primo's
-`docs/evidence/data/parser-corners-results.jsonl.gz`. The lexical, incremental and
+`docs/evidence/data/parser-corners-results.jsonl.gz`. The Unicode, encoding, lexical, incremental and
 rejection cases were written for this repository. See [MIT license](LICENSE).
 
 To add a case, save a minimal input at `cases/SUITE/LOGIC/slug.smt2` and
