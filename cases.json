@@ -167,6 +167,1227 @@
     "sha256": "13219be0a44adf1916680da725ee5e7765318d4292a1b4655f341277cad8644c"
   },
   {
+    "id": "names-invalid/QF_UF/bare-17",
+    "file": "cases/names-invalid/QF_UF/bare-17.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "17 is not a symbol in a declaration.",
+    "sha256": "07a58fb8766b2e7db8ea6cc283e0f75654e6a154acab16e254cdcb37947f60d2"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-as",
+    "file": "cases/names-invalid/QF_UF/bare-as.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "as is not a symbol in a declaration.",
+    "sha256": "f07a795466f47d2c217c48ea14f39868f0b5a1d2f68e79661af3002864814764"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-assert",
+    "file": "cases/names-invalid/QF_UF/bare-assert.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "assert is not a symbol in a declaration.",
+    "sha256": "b7298f7a8fd96939a6373c0e46e7c592cd2d1f6320d6bdb5b28aab37412aef4a"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-bang",
+    "file": "cases/names-invalid/QF_UF/bare-bang.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "! is not a symbol in a declaration.",
+    "sha256": "2d78c1131ab3a2bfdf09c78ca6d1d90d0df54710508c0f268834dbf99f0237ab"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-binary",
+    "file": "cases/names-invalid/QF_UF/bare-binary.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "BINARY is not a symbol in a declaration.",
+    "sha256": "9fbad84600b4ca6621ca403eac8e7188a7945a890939ec2ffd647286b819ba76"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-check-sat",
+    "file": "cases/names-invalid/QF_UF/bare-check-sat.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "check-sat is not a symbol in a declaration.",
+    "sha256": "42387769615ba410acf8d04d5ec4dfd12becee0f4e7c700dc503c6abed26e1a6"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-check-sat-assuming",
+    "file": "cases/names-invalid/QF_UF/bare-check-sat-assuming.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "check-sat-assuming is not a symbol in a declaration.",
+    "sha256": "4160a0c11bfeb4996874633692acd88ee3b1044d83e92ffbe16a77e6cd840c30"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-decimal",
+    "file": "cases/names-invalid/QF_UF/bare-decimal.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "DECIMAL is not a symbol in a declaration.",
+    "sha256": "a96a0674a7d17d0d4259e4170b34b49bb5c1662251172a2c2b45a0ae4d747e41"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-const",
+    "file": "cases/names-invalid/QF_UF/bare-declare-const.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-const is not a symbol in a declaration.",
+    "sha256": "658a8e4096af7b9fae0952ee6c3cec5679de4e3dd2a4f49152ad40577dd37ed3"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-datatype",
+    "file": "cases/names-invalid/QF_UF/bare-declare-datatype.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-datatype is not a symbol in a declaration.",
+    "sha256": "78eda4dc8d2970905e12e404844970b8890abbfa10666675f647a0376e7fed36"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-datatypes",
+    "file": "cases/names-invalid/QF_UF/bare-declare-datatypes.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-datatypes is not a symbol in a declaration.",
+    "sha256": "d91889daf54ee5704d19aec8b9f7b93fd4b0b6e87b010d625de5e67501604792"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-fun",
+    "file": "cases/names-invalid/QF_UF/bare-declare-fun.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-fun is not a symbol in a declaration.",
+    "sha256": "6580e6001bc3579d40862bef6959204dfade4c6afa8e96ccba342637fdde14f0"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-sort",
+    "file": "cases/names-invalid/QF_UF/bare-declare-sort.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-sort is not a symbol in a declaration.",
+    "sha256": "2a18d3ce96e7ce17ee39eb62158111d0fa3a12463b1e593584842dc3d94f29b0"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-declare-sort-parameter",
+    "file": "cases/names-invalid/QF_UF/bare-declare-sort-parameter.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "declare-sort-parameter is not a symbol in a declaration.",
+    "sha256": "a746b9aaebade660a3d7fabb6b4fbb44bc16b5a57f1c96dcd0462c73e03110a6"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-define-const",
+    "file": "cases/names-invalid/QF_UF/bare-define-const.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "define-const is not a symbol in a declaration.",
+    "sha256": "3bae19caafd30e945cf637ecd8d533a3d11097b548fdc32174d5d01485f15037"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-define-fun",
+    "file": "cases/names-invalid/QF_UF/bare-define-fun.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "define-fun is not a symbol in a declaration.",
+    "sha256": "07f9223b368c18a4fa9302a7710b5cbbd62b4ad7270f569d541781ebccf91eb6"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-define-fun-rec",
+    "file": "cases/names-invalid/QF_UF/bare-define-fun-rec.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "define-fun-rec is not a symbol in a declaration.",
+    "sha256": "f1e22cb79400d1edf5e774a9f6727a7a168d298f51a862905f3a8f45770f6604"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-define-funs-rec",
+    "file": "cases/names-invalid/QF_UF/bare-define-funs-rec.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "define-funs-rec is not a symbol in a declaration.",
+    "sha256": "e101d98ba4f1516a358a743f7f695bccc3a77936dc02d64d31f2888686215225"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-define-sort",
+    "file": "cases/names-invalid/QF_UF/bare-define-sort.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "define-sort is not a symbol in a declaration.",
+    "sha256": "b33edfad1dd3df1473cb7e31187002aba31433bd202247593cdaaa18925c3f7f"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-echo",
+    "file": "cases/names-invalid/QF_UF/bare-echo.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "echo is not a symbol in a declaration.",
+    "sha256": "ae10485d615e70d84247755d430a5e8aa62718e922020aa574af165876a89608"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-exists",
+    "file": "cases/names-invalid/QF_UF/bare-exists.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "exists is not a symbol in a declaration.",
+    "sha256": "77c72d27b3b25960a1f74b176782458c4cdc9489c4f02a90e5901043febfe495"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-exit",
+    "file": "cases/names-invalid/QF_UF/bare-exit.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "exit is not a symbol in a declaration.",
+    "sha256": "465233d04e5f7710bd23222518cd55e083d0d1a88c04444315930e383ab926be"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-forall",
+    "file": "cases/names-invalid/QF_UF/bare-forall.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "forall is not a symbol in a declaration.",
+    "sha256": "1eaa73915ca6ef58ac18450a77190a12a9c128dd7ff5d0002fa6df31f28539dc"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-assertions",
+    "file": "cases/names-invalid/QF_UF/bare-get-assertions.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-assertions is not a symbol in a declaration.",
+    "sha256": "1662816c8f5ebb3580e6859becc360584838447bae919b80a60627f8810e9493"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-assignment",
+    "file": "cases/names-invalid/QF_UF/bare-get-assignment.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-assignment is not a symbol in a declaration.",
+    "sha256": "ecc0505a3556193c1c3ff6dbe7f86abe7f80c60a245582b7b06b81f3b61a18c3"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-info",
+    "file": "cases/names-invalid/QF_UF/bare-get-info.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-info is not a symbol in a declaration.",
+    "sha256": "e6b9c62965fbf4a2aca85be5f11e0ee88db7e7254d5f1c95f2bcad528466adbd"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-model",
+    "file": "cases/names-invalid/QF_UF/bare-get-model.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-model is not a symbol in a declaration.",
+    "sha256": "6a6a6634518d74092c1cc13012cf22a44d6f2cd1bc7964ad8da33c24dc16ccdd"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-option",
+    "file": "cases/names-invalid/QF_UF/bare-get-option.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-option is not a symbol in a declaration.",
+    "sha256": "e0284f94befa7c80ef817ecd69ceed312aa76a2d7323667f3c8c79cd09017146"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-proof",
+    "file": "cases/names-invalid/QF_UF/bare-get-proof.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-proof is not a symbol in a declaration.",
+    "sha256": "7e600bdb07420c9e6d8581aa7628f3944923d8a6ed81ab468b2521c9f52d028c"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-unsat-assumptions",
+    "file": "cases/names-invalid/QF_UF/bare-get-unsat-assumptions.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-unsat-assumptions is not a symbol in a declaration.",
+    "sha256": "2ade9d7d15707df4d583e480093b9621615becf625852ca32bb83871d0223b4b"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-unsat-core",
+    "file": "cases/names-invalid/QF_UF/bare-get-unsat-core.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-unsat-core is not a symbol in a declaration.",
+    "sha256": "ba943f4dd29569bb2e213672f8f563b9ef935607c73a27c9f034a1ff7857b1ed"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-get-value",
+    "file": "cases/names-invalid/QF_UF/bare-get-value.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "get-value is not a symbol in a declaration.",
+    "sha256": "4d06190ac171b444c04889f14a184b781e161c99fa094207ec201ac6ad46d005"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-hexadecimal",
+    "file": "cases/names-invalid/QF_UF/bare-hexadecimal.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "HEXADECIMAL is not a symbol in a declaration.",
+    "sha256": "bf336d5cdbd2fd034897ffbc73d92e54a32afe121b3f363de04fce26bbf265ca"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-keyword",
+    "file": "cases/names-invalid/QF_UF/bare-keyword.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": ":named is not a symbol in a declaration.",
+    "sha256": "1c4b8a38bf4db3b4b432d170fe7dae1a93695c3fe3d6d4242ccd55a2584a2961"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-lambda",
+    "file": "cases/names-invalid/QF_UF/bare-lambda.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "lambda is not a symbol in a declaration.",
+    "sha256": "cdb164179004d87a624200eb01611e35e82031b729283eaa0a1a421af7346be0"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-let",
+    "file": "cases/names-invalid/QF_UF/bare-let.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "let is not a symbol in a declaration.",
+    "sha256": "31bf40f59fadc1e3974bbf2f66b5be370a0e6fed8f215e5730a11b4ee14566de"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-match",
+    "file": "cases/names-invalid/QF_UF/bare-match.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "match is not a symbol in a declaration.",
+    "sha256": "f7db69fa45cde78256afa7f1c9cf86df1d8e324c1c1afda348f2c2c6ddc72042"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-numeral",
+    "file": "cases/names-invalid/QF_UF/bare-numeral.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "NUMERAL is not a symbol in a declaration.",
+    "sha256": "c585ff36d7ef522cbebcecd8089fe1f5646eb5bfbdb8e488b93ba894d25a94da"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-par",
+    "file": "cases/names-invalid/QF_UF/bare-par.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "par is not a symbol in a declaration.",
+    "sha256": "2041dd0cd8f0f7705e4dbbb712fb5f3539c691bd28cd2694e8c39e2aeb72ac75"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-pop",
+    "file": "cases/names-invalid/QF_UF/bare-pop.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "pop is not a symbol in a declaration.",
+    "sha256": "0c118ba20a96f3beae63b016060b2eb9a52fdab567ab26e371dfaaa1ccb9dd12"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-push",
+    "file": "cases/names-invalid/QF_UF/bare-push.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "push is not a symbol in a declaration.",
+    "sha256": "f7f48d34459ecb2d3211e41dfbb6b90c79b0df1d493b7219230c6db08197f922"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-reset",
+    "file": "cases/names-invalid/QF_UF/bare-reset.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "reset is not a symbol in a declaration.",
+    "sha256": "c50294632d8fea591d0a1b140c9263ce0d0d1c26b4b6cb304bfbe0eebff94cc8"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-reset-assertions",
+    "file": "cases/names-invalid/QF_UF/bare-reset-assertions.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "reset-assertions is not a symbol in a declaration.",
+    "sha256": "0d83589cf9bdbd865beaa29196371c40a1650d936ea85a928658de5955c38092"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-set-info",
+    "file": "cases/names-invalid/QF_UF/bare-set-info.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "set-info is not a symbol in a declaration.",
+    "sha256": "f136a8bf8bb67a5a3afb7f46fead1bfe837f5957ea91b76876b8ff0429732210"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-set-logic",
+    "file": "cases/names-invalid/QF_UF/bare-set-logic.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "set-logic is not a symbol in a declaration.",
+    "sha256": "14644a973b9ce4a8284e46e7d3a5c0bb2858667514322410ee6c7dbb834e188d"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-set-option",
+    "file": "cases/names-invalid/QF_UF/bare-set-option.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "set-option is not a symbol in a declaration.",
+    "sha256": "ec57e67b643ff9dee431975979ea63dafa7134d7e9752c2aa26b77b3a5a89540"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-string",
+    "file": "cases/names-invalid/QF_UF/bare-string.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "STRING is not a symbol in a declaration.",
+    "sha256": "1a0faba18955c7caca98f3410d5f0b30baf3fb00485f349cc2c87a69ff9975d7"
+  },
+  {
+    "id": "names-invalid/QF_UF/bare-underscore",
+    "file": "cases/names-invalid/QF_UF/bare-underscore.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "_ is not a symbol in a declaration.",
+    "sha256": "e9452b26bf1b17d0f143dcfbc784002bc8747adfefb38800096b0f676d586315"
+  },
+  {
+    "id": "names-invalid/QF_UF/keyword-binder",
+    "file": "cases/names-invalid/QF_UF/keyword-binder.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A quoted command head or non-symbol variable violates the grammar.",
+    "sha256": "543416594fe8a7819d29a67dbae55a854530d36a71873f4841b9a74fd9f4aced"
+  },
+  {
+    "id": "names-invalid/QF_UF/let-binder",
+    "file": "cases/names-invalid/QF_UF/let-binder.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A quoted command head or non-symbol variable violates the grammar.",
+    "sha256": "310ff36fcaabd8fbdb0ab118fc16ad0bee496aad0301448b6ce80c727fad2584"
+  },
+  {
+    "id": "names-invalid/QF_UF/let-use",
+    "file": "cases/names-invalid/QF_UF/let-use.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A quoted command head or non-symbol variable violates the grammar.",
+    "sha256": "4e075f88b96aba035d8083d0c434abc4c43338deb4ef985168b2ccf42e1a8240"
+  },
+  {
+    "id": "names-invalid/QF_UF/quoted-command",
+    "file": "cases/names-invalid/QF_UF/quoted-command.smt2",
+    "suite": "names-invalid",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A quoted command head or non-symbol variable violates the grammar.",
+    "sha256": "425ddeb6510f9eb45185c3aa1199dfc5dd9809c8536738ab646ce15495f0153b"
+  },
+  {
+    "id": "names/QF_UF/alias-shadow",
+    "file": "cases/names/QF_UF/alias-shadow.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A quoted binder shadows the bare global spelling.",
+    "sha256": "876ad60a4bb683133d6de499c69c7abdc202bbf65308ff6be1b61fa4e3473723"
+  },
+  {
+    "id": "names/QF_UF/annotation",
+    "file": "cases/names/QF_UF/annotation.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A keyword and a quoted variable with the same bytes coexist.",
+    "sha256": "c34f3cba7bc678fb18460e19b74d12516626228a2e19c05e51bc55697998fb82"
+  },
+  {
+    "id": "names/QF_UF/bare-to-quoted",
+    "file": "cases/names/QF_UF/bare-to-quoted.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Quoting an ordinary name preserves identity.",
+    "sha256": "f581b19daf567875c4a2ad74615640f2796f18f306c00b9de128e5554ba35569"
+  },
+  {
+    "id": "names/QF_UF/case",
+    "file": "cases/names/QF_UF/case.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Case distinguishes Let from |let|.",
+    "sha256": "16e693f6696a99db47fb8d803b0134c5e2fae41d89ad8da79c27b9d366cdaaa8"
+  },
+  {
+    "id": "names/QF_UF/let-function",
+    "file": "cases/names/QF_UF/let-function.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Quoted let in function position is an application.",
+    "sha256": "308e4ef1e4bf391cd388557d5e3ea45eeeeb48edbf97a3e5efb57a0a78f05e81"
+  },
+  {
+    "id": "names/QF_UF/let-local",
+    "file": "cases/names/QF_UF/let-local.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Quoted let can name a bound variable.",
+    "sha256": "f357e7c9ea3a91660eaa335c351dea40fe6fc3843f9e463aa0469bab794edc5c"
+  },
+  {
+    "id": "names/QF_UF/let-syntax",
+    "file": "cases/names/QF_UF/let-syntax.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The binder let and the name |let| coexist.",
+    "sha256": "4be818141e058721c8644617467d6ef36c5dd6b95f2634182751c4ffd3dba643"
+  },
+  {
+    "id": "names/QF_UF/plus-uf",
+    "file": "cases/names/QF_UF/plus-uf.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "Arithmetic + is available as a variable in QF_UF.",
+    "sha256": "8974a5eaed74156cbbb3a74933a1f6bdb490838effc54c2b55495ec7991dd6f9"
+  },
+  {
+    "id": "names/QF_UF/prefix",
+    "file": "cases/names/QF_UF/prefix.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "A reserved prefix does not reserve a longer spelling.",
+    "sha256": "bd6ffd233390c4df69d2b03bd2b591ec31368fa5715c80f40e4b0c8ba2490202"
+  },
+  {
+    "id": "names/QF_UF/quoted-17",
+    "file": "cases/names/QF_UF/quoted-17.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |17| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "0d8ccda3d765d0e1a4769b493019e526fab49a340bd72d0520d98a26a6224e3b"
+  },
+  {
+    "id": "names/QF_UF/quoted-as",
+    "file": "cases/names/QF_UF/quoted-as.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |as| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "1bf193e0ea949837f9a3f8f50a1202bd8ae19bd7f210a0a1d5d66dafa1f110cf"
+  },
+  {
+    "id": "names/QF_UF/quoted-assert",
+    "file": "cases/names/QF_UF/quoted-assert.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |assert| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "6560c22d84441d3a669a54d37419706fdbfc726d1118a34051b1dee51f4a2357"
+  },
+  {
+    "id": "names/QF_UF/quoted-bang",
+    "file": "cases/names/QF_UF/quoted-bang.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |!| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "31bb1298a7a125406bd80729e4f7c739c44edb57b314aa59daaf7bf102626965"
+  },
+  {
+    "id": "names/QF_UF/quoted-binary",
+    "file": "cases/names/QF_UF/quoted-binary.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |BINARY| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "b97fc0938ab4ed13e233a8faf7335ba60fc937483a8c27c1e4fd41067184f2cd"
+  },
+  {
+    "id": "names/QF_UF/quoted-check-sat",
+    "file": "cases/names/QF_UF/quoted-check-sat.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |check-sat| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "f85d1dd05103bb9e812552d62990c481867f619a232f5dc85ac5999b6827ea84"
+  },
+  {
+    "id": "names/QF_UF/quoted-check-sat-assuming",
+    "file": "cases/names/QF_UF/quoted-check-sat-assuming.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |check-sat-assuming| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "e7538cdd51d20d681e6fece4365c3d11ce55472c075f933fa4fbd4ea3819d00e"
+  },
+  {
+    "id": "names/QF_UF/quoted-decimal",
+    "file": "cases/names/QF_UF/quoted-decimal.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |DECIMAL| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "83f5c66949cf2089bfe5a5f36254da4456746e75bd6bafb918301aba557ba8ae"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-const",
+    "file": "cases/names/QF_UF/quoted-declare-const.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-const| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "8077a890ddb84c609571550baa9f04a6c2c715ada5f4c319a9505a237828bab3"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-datatype",
+    "file": "cases/names/QF_UF/quoted-declare-datatype.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-datatype| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "0818ddb48aa223715c89b44b98fbdf5f172c24d5f064677552ebbdf8638ac54b"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-datatypes",
+    "file": "cases/names/QF_UF/quoted-declare-datatypes.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-datatypes| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "1ad3d89e4bb717f5bf6fd5a74b88f62e2f995ced22cacb7d0db81b91c493c511"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-fun",
+    "file": "cases/names/QF_UF/quoted-declare-fun.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-fun| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "7ece8c3959d55fbf4f8a3707a6942caf83d9366809e4ca975a51cdb2847b677c"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-sort",
+    "file": "cases/names/QF_UF/quoted-declare-sort.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-sort| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "dfb58c350ef2693c5837e1dad2301276cc9bfad28ea4927a6f7c9e5ef8e38f32"
+  },
+  {
+    "id": "names/QF_UF/quoted-declare-sort-parameter",
+    "file": "cases/names/QF_UF/quoted-declare-sort-parameter.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |declare-sort-parameter| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "ccd0502b169706c766a4654d83218ea44af4ca4eb29a244cfd211e021ef0ad0a"
+  },
+  {
+    "id": "names/QF_UF/quoted-define-const",
+    "file": "cases/names/QF_UF/quoted-define-const.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |define-const| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "b1fc92ce25bd9f417475dd3f19590e0e3ef4778ff54a190cf0d4a64dd9feabbc"
+  },
+  {
+    "id": "names/QF_UF/quoted-define-fun",
+    "file": "cases/names/QF_UF/quoted-define-fun.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |define-fun| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "e3bf127f043af45fa6feaee7be7147d3c81fe57f688bfba32feb42456f54263a"
+  },
+  {
+    "id": "names/QF_UF/quoted-define-fun-rec",
+    "file": "cases/names/QF_UF/quoted-define-fun-rec.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |define-fun-rec| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "30b0f1bd88eca8076e0179605fc9e8f6b99ce871c66c14bf20011d6bdf7133f2"
+  },
+  {
+    "id": "names/QF_UF/quoted-define-funs-rec",
+    "file": "cases/names/QF_UF/quoted-define-funs-rec.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |define-funs-rec| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "95588db87afe29fa840d06b7398beaf20a23cc0ead61ac6e68258f182414d73d"
+  },
+  {
+    "id": "names/QF_UF/quoted-define-sort",
+    "file": "cases/names/QF_UF/quoted-define-sort.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |define-sort| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "afdd50e68deeb02146773c0b6aa83ee21685938226490093257294653eace20b"
+  },
+  {
+    "id": "names/QF_UF/quoted-echo",
+    "file": "cases/names/QF_UF/quoted-echo.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |echo| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "3c7af21f0f988ec8db82ce043d85dd9aebda2398bb3ba1634910eb3684de2c8f"
+  },
+  {
+    "id": "names/QF_UF/quoted-exists",
+    "file": "cases/names/QF_UF/quoted-exists.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |exists| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "0ced160f69f371e896ad9dbd1b72c24252fe79491402a17e22dd91bac8b41609"
+  },
+  {
+    "id": "names/QF_UF/quoted-exit",
+    "file": "cases/names/QF_UF/quoted-exit.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |exit| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "13ca72cb4e43e9f1096c4c1b9b01951570182ce48cf3824854218cd35f2c5b2b"
+  },
+  {
+    "id": "names/QF_UF/quoted-forall",
+    "file": "cases/names/QF_UF/quoted-forall.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |forall| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "a7f956ccd397491a62124fd3da7c82c5c8671b5ebf08de4092097fe75fd1274a"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-assertions",
+    "file": "cases/names/QF_UF/quoted-get-assertions.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-assertions| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "314ecee0ff69c09b65e9deb1b8bc5abb3997d5d15580177c2448cdc2f955485c"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-assignment",
+    "file": "cases/names/QF_UF/quoted-get-assignment.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-assignment| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "d68e99e72e73c9019d6d82a2cab7c2b4e6495e264d9f5571bd37d67800949eed"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-info",
+    "file": "cases/names/QF_UF/quoted-get-info.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-info| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "0eae59f6db226ce0102076c279bf7cbe804c34f10d47bf929665fdeeff3ac639"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-model",
+    "file": "cases/names/QF_UF/quoted-get-model.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-model| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "4ea8eefee1881a54f882061a86bc084fbda14b8d59ef80673a954429ebf04337"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-option",
+    "file": "cases/names/QF_UF/quoted-get-option.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-option| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "316c0413582c79684da03e2092b4f08cf264c53d772563c4f31970adf3979ebb"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-proof",
+    "file": "cases/names/QF_UF/quoted-get-proof.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-proof| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "7f16c82a820e618acc4ac081cc0e0db520c22c099c0b07f5fb4103e6c30e191c"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-unsat-assumptions",
+    "file": "cases/names/QF_UF/quoted-get-unsat-assumptions.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-unsat-assumptions| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "02c96a889dce41823a729ca9a7e7178fc9756842bf5cfe82bdebf49739756f2e"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-unsat-core",
+    "file": "cases/names/QF_UF/quoted-get-unsat-core.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-unsat-core| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "4213752b16b35f8de9b7074c7ee3cfe35ae9eaeb1969cc87cc2be1966d3558fd"
+  },
+  {
+    "id": "names/QF_UF/quoted-get-value",
+    "file": "cases/names/QF_UF/quoted-get-value.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |get-value| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "03863b8748819c1aa2e616eb86d47a33a4d0db11c68538ffbc9e9c65559e3b34"
+  },
+  {
+    "id": "names/QF_UF/quoted-hexadecimal",
+    "file": "cases/names/QF_UF/quoted-hexadecimal.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |HEXADECIMAL| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "8e2bd035900b9ea1a7dda78aa90d09a9a5e86ffdc64e1340c8d951de262b856d"
+  },
+  {
+    "id": "names/QF_UF/quoted-keyword",
+    "file": "cases/names/QF_UF/quoted-keyword.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |:named| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "8c190eecef36be40cdef52902be8676cbbaca152d2ee62d6d9d7ff3c39fc32ea"
+  },
+  {
+    "id": "names/QF_UF/quoted-lambda",
+    "file": "cases/names/QF_UF/quoted-lambda.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |lambda| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "5dcc7da9616a134d9d9c0f5900bde6d5ca97600a6eef59958e096af6dd31bdc9"
+  },
+  {
+    "id": "names/QF_UF/quoted-let",
+    "file": "cases/names/QF_UF/quoted-let.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |let| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "7f0179194df4366ab94cf98587d36dfede323f92c50ce2d29141a2bb0e6879f5"
+  },
+  {
+    "id": "names/QF_UF/quoted-match",
+    "file": "cases/names/QF_UF/quoted-match.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |match| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "0963e84a5ad8047b24213c8e759d2e4bfd30f35d818d5d8ede812dee28d6f868"
+  },
+  {
+    "id": "names/QF_UF/quoted-numeral",
+    "file": "cases/names/QF_UF/quoted-numeral.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |NUMERAL| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "24f3b5e032426e1aef1ecad2da641f2a0b2a18aeb9cc9b038001d1e75227b034"
+  },
+  {
+    "id": "names/QF_UF/quoted-par",
+    "file": "cases/names/QF_UF/quoted-par.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |par| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "2a8e16cd0b2c1b9a84d9d91e875fbb1c478d0f999faf374cd7ea4c309146dec9"
+  },
+  {
+    "id": "names/QF_UF/quoted-pop",
+    "file": "cases/names/QF_UF/quoted-pop.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |pop| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "4b9569ee728ca84c35d211da3e77102a91330ee802d815f845cc74c80de5def1"
+  },
+  {
+    "id": "names/QF_UF/quoted-push",
+    "file": "cases/names/QF_UF/quoted-push.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |push| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "fc0fe07b7e54544a0cf22760a89ace5cc05a33528436f2613c8ce8f2c0f35f90"
+  },
+  {
+    "id": "names/QF_UF/quoted-reset",
+    "file": "cases/names/QF_UF/quoted-reset.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |reset| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "aa4d62469de556af78c2e52fc9c985a2c79a98c08ce7cc7e1c3e836b723d5ca9"
+  },
+  {
+    "id": "names/QF_UF/quoted-reset-assertions",
+    "file": "cases/names/QF_UF/quoted-reset-assertions.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |reset-assertions| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "44fdc8dedffb04e007c54d20d5165961780c448e5f16d9339a6289e327a3209a"
+  },
+  {
+    "id": "names/QF_UF/quoted-set-info",
+    "file": "cases/names/QF_UF/quoted-set-info.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |set-info| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "08d2fa420e3e5843a34948af9b00e736c1dc46837a0e8007150dec2427eba22c"
+  },
+  {
+    "id": "names/QF_UF/quoted-set-logic",
+    "file": "cases/names/QF_UF/quoted-set-logic.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |set-logic| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "ec04be8765ba44adb135df762a1c74818cab35217f1f708382a0c272c2c83f5b"
+  },
+  {
+    "id": "names/QF_UF/quoted-set-option",
+    "file": "cases/names/QF_UF/quoted-set-option.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |set-option| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "6a94c6ee094965fa58c5dbcb1b7b5a0799c2618e27408741103652f23c4ea6fc"
+  },
+  {
+    "id": "names/QF_UF/quoted-string",
+    "file": "cases/names/QF_UF/quoted-string.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |STRING| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "d63f56b67f4556a8724bc83dca54e615dd065b0d7f0bcb1d47cdb182eebef320"
+  },
+  {
+    "id": "names/QF_UF/quoted-to-bare",
+    "file": "cases/names/QF_UF/quoted-to-bare.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Quoting an ordinary name preserves identity.",
+    "sha256": "b54c21560101667a936d15ef4037d8751aaefa50bbc13d17fd3c5a3dd0a252af"
+  },
+  {
+    "id": "names/QF_UF/quoted-underscore",
+    "file": "cases/names/QF_UF/quoted-underscore.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "unsat"
+    ],
+    "description": "Use |_| as a Boolean identifier in two contradictory assertions.",
+    "sha256": "75371274e1101d63ceea543b7debefd6b6c1cae5057e9dcd1a432517f865e0e9"
+  },
+  {
+    "id": "names/QF_UF/status",
+    "file": "cases/names/QF_UF/status.smt2",
+    "suite": "names",
+    "logic": "QF_UF",
+    "expected": [
+      "sat"
+    ],
+    "description": "The response symbol sat is available as an identifier.",
+    "sha256": "d03a793a189a4aa6f639ff3af206d83150c6c4d7659b0abbbad72c128343b87d"
+  },
+  {
     "id": "nary/QF_LRA/bool-and-3-sat",
     "file": "cases/nary/QF_LRA/bool-and-3-sat.smt2",
     "suite": "nary",
@@ -1727,6 +2948,94 @@
     ],
     "description": "A quoted binding shadows an unquoted declaration.",
     "sha256": "3733ac451e248377de6a9216db24ac4fc00031fe2478742d1dc1659c6cdd7ef1"
+  },
+  {
+    "id": "shadowing/QF_LRA/bare-plus",
+    "file": "cases/shadowing/QF_LRA/bare-plus.smt2",
+    "suite": "shadowing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol +.",
+    "sha256": "387a65b43dcc35ac7bca3eba02828bf3487259ca0424748b19402036fa49a9d5"
+  },
+  {
+    "id": "shadowing/QF_LRA/quoted-plus",
+    "file": "cases/shadowing/QF_LRA/quoted-plus.smt2",
+    "suite": "shadowing",
+    "logic": "QF_LRA",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol +.",
+    "sha256": "6ee832e4c657c2e3d03fd986ef9566808714f7921f48747caadbc54e13ee883f"
+  },
+  {
+    "id": "shadowing/QF_UF/bare-and",
+    "file": "cases/shadowing/QF_UF/bare-and.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol and.",
+    "sha256": "59aa8f0263ee9f26d82a913a30d6de0de8ebd7e5838bd64be1bbb60091122c6f"
+  },
+  {
+    "id": "shadowing/QF_UF/bare-or",
+    "file": "cases/shadowing/QF_UF/bare-or.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol or.",
+    "sha256": "95112e69ab1adbec6a16180a56f0c138dcfcefd0247a2baeab3d5795db110ee7"
+  },
+  {
+    "id": "shadowing/QF_UF/bare-true",
+    "file": "cases/shadowing/QF_UF/bare-true.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol true.",
+    "sha256": "84ee07bcc4e59c32dddf8ba79a1e7bceae46894c1809d7a3c131443ceacd94a9"
+  },
+  {
+    "id": "shadowing/QF_UF/quoted-and",
+    "file": "cases/shadowing/QF_UF/quoted-and.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol and.",
+    "sha256": "c277a7d8cd2e243a55c9c119917d8e236c7e77428b5f7e82a25882d938a70763"
+  },
+  {
+    "id": "shadowing/QF_UF/quoted-or",
+    "file": "cases/shadowing/QF_UF/quoted-or.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol or.",
+    "sha256": "064fc5a608270878e53447dbd52be58da4d2a31e74735215b9ade5067dc77d94"
+  },
+  {
+    "id": "shadowing/QF_UF/quoted-true",
+    "file": "cases/shadowing/QF_UF/quoted-true.smt2",
+    "suite": "shadowing",
+    "logic": "QF_UF",
+    "expected": [
+      "reject"
+    ],
+    "description": "A binder cannot shadow the active theory symbol true.",
+    "sha256": "43b5d6862aea79555450ecfefdee7e30511ef3fd97ef5ea68680bcc630faa716"
   },
   {
     "id": "syntax/QF_UF/bad-parameter",

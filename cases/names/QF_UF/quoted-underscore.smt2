@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |_| Bool)
+(assert |_|)
+(assert (not |_|))
+(check-sat)

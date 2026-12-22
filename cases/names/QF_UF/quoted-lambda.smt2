@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |lambda| Bool)
+(assert |lambda|)
+(assert (not |lambda|))
+(check-sat)

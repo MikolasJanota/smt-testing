@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |NUMERAL| Bool)
+(assert |NUMERAL|)
+(assert (not |NUMERAL|))
+(check-sat)

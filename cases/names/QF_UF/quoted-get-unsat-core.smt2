@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |get-unsat-core| Bool)
+(assert |get-unsat-core|)
+(assert (not |get-unsat-core|))
+(check-sat)

@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |declare-datatype| Bool)
+(assert |declare-datatype|)
+(assert (not |declare-datatype|))
+(check-sat)

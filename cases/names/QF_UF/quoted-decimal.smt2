@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |DECIMAL| Bool)
+(assert |DECIMAL|)
+(assert (not |DECIMAL|))
+(check-sat)

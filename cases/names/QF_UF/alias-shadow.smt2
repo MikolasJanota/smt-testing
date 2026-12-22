@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const abc Bool)
+(assert abc)
+(assert (let ((|abc| false)) (not abc)))
+(check-sat)

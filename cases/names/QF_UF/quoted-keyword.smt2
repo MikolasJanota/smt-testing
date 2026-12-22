@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |:named| Bool)
+(assert |:named|)
+(assert (not |:named|))
+(check-sat)

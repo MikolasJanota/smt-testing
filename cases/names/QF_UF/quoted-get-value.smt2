@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |get-value| Bool)
+(assert |get-value|)
+(assert (not |get-value|))
+(check-sat)

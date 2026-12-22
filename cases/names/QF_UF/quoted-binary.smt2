@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |BINARY| Bool)
+(assert |BINARY|)
+(assert (not |BINARY|))
+(check-sat)

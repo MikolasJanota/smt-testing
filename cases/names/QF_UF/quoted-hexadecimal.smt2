@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |HEXADECIMAL| Bool)
+(assert |HEXADECIMAL|)
+(assert (not |HEXADECIMAL|))
+(check-sat)

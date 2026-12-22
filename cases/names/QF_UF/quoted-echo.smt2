@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |echo| Bool)
+(assert |echo|)
+(assert (not |echo|))
+(check-sat)

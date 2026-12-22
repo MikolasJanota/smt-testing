@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const Let Bool)
+(declare-const |let| Bool)
+(assert (distinct Let |let|))
+(check-sat)

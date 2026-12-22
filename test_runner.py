@@ -130,6 +130,8 @@ class RunnerTests(unittest.TestCase):
             ("accept", 0, "Successfully read SMT-LIB file", "pass"),
             ("reject", 0, "Successfully read SMT-LIB file", "unexpected-accept"),
             ("reject", 1, "Error parsing file: expected term", "pass"),
+            ("reject", 1, "Nonstandard command: |assert|", "pass"),
+            ("accept", 1, "Nonstandard command: mystery", "unexpected-reject"),
             ("accept", 1, "Error lexing file: bad token", "unexpected-reject"),
             ("reject", 1, "Error reading file: unavailable", "driver-error"),
             ("reject", 101, "thread panicked at line 10", "crash"),

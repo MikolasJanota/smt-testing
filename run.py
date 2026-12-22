@@ -14,9 +14,9 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SINGLE = ("parser", "nary", "lexical", "unicode")
-SYNTAX_ERRORS = ("syntax", "unicode-invalid", "utf8-invalid")
-SUITES = (*SINGLE, "incremental", *SYNTAX_ERRORS, "typing")
+SINGLE = ("parser", "nary", "lexical", "unicode", "names")
+SYNTAX_ERRORS = ("syntax", "unicode-invalid", "utf8-invalid", "names-invalid")
+SUITES = (*SINGLE, "incremental", *SYNTAX_ERRORS, "typing", "shadowing")
 LOGICS = ("QF_UF", "QF_LRA")
 DIAGNOSTIC = re.compile(
     r"(?im)^\s*(?:\(error\b|(?:at line [0-9]+:[ \t]*)?(?:parse|syntax|type) error\b)"
@@ -64,7 +64,7 @@ def corpus(root):
                 valid_utf8 = False
             if valid_utf8 == (suite == "utf8-invalid"):
                 raise ValueError(f"wrong UTF-8 classification: {path}")
-        if suite in SYNTAX_ERRORS or suite == "typing":
+        if suite in SYNTAX_ERRORS or suite in ("typing", "shadowing"):
             ok = want == ["reject"]
         else:
             ok = (
@@ -145,7 +145,9 @@ def blazing_verdict(expected, code, out, err):
     if (
         code == 1
         and not out
-        and err.startswith(("Error lexing file:", "Error parsing file:"))
+        and err.startswith(
+            ("Error lexing file:", "Error parsing file:", "Nonstandard command:")
+        )
     ):
         return "pass" if expected == ["reject"] else "unexpected-reject"
     return "driver-error"
@@ -279,7 +281,7 @@ def main():
             cli.error("solver and checker must each include {proof} and {input}")
         if any(r["suite"] not in SINGLE for r in rows):
             cli.error(
-                "proof checking requires single-query cases (--suite parser --suite nary --suite lexical --suite unicode)"
+                "proof checking requires single-query cases (--suite parser --suite nary --suite lexical --suite unicode --suite names)"
             )
     elif "{proof}" in tool:
         cli.error("use --checker with {proof}")

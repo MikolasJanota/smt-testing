@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |define-sort| Bool)
+(assert |define-sort|)
+(assert (not |define-sort|))
+(check-sat)

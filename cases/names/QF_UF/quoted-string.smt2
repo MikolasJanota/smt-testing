@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |STRING| Bool)
+(assert |STRING|)
+(assert (not |STRING|))
+(check-sat)

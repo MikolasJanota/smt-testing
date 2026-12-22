@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |get-option| Bool)
+(assert |get-option|)
+(assert (not |get-option|))
+(check-sat)

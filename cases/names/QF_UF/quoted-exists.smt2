@@ -1,0 +1,5 @@
+(set-logic QF_UF)
+(declare-const |exists| Bool)
+(assert |exists|)
+(assert (not |exists|))
+(check-sat)
